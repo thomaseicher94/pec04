@@ -271,11 +271,7 @@ p {
     }
 }
 
-
-
-.Header-ulLeft {}
-
-.Header-liLeft {
+.Header-ulLeft {
     display: flex;
     flex-flow: row nowrap;
     justify-content: start;
@@ -286,6 +282,8 @@ p {
         font-weight: 700;
     }
 }
+
+.Header-liLeft {}
 
 .Header-aLeft {}
 
