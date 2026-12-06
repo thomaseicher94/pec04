@@ -1,12 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Artículo Duna - AttikStudio</title>
+    <meta name="description"
+        content="Descubre Duna, una pieza de mobiliario que combina líneas contemporáneas, equilibrio visual y sensibilidad en cada detalle.">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
     <link rel="stylesheet" href="css/duna.css">
-
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -19,7 +21,7 @@
 
     <!-- CABECERA -->
 
-     <header class="Header">
+    <header class="Header">
         <a href="index.html" class="Header-a">
             <img src="assets/logo-attikstudio-negative.svg" alt="AttikStudio Logo" loading="lazy" class="Header-img">
         </a>
@@ -48,8 +50,8 @@
                     <a href="carrito.html" class="Header-aRight">Carrito</a>
                 </li>
             </ul>
-            <a href="../pec04/carrito.html" class="Header-cartSymbol">
-                <img src="assets/bag-red.svg" alt="" class="Header-cartImg">
+            <a href="carrito.html" class="Header-cartSymbol">
+                <img src="assets/bag-red.svg" alt="Carrito" class="Header-cartImg">
             </a>
         </nav>
     </header>
@@ -60,12 +62,13 @@
 
         <div class="ProductHeader">
             <div class="ProductHeader-imgWrapper">
-                <img src="assets/simbolo-attikstudio.svg" alt="Símbolo AttikStudio" loading="lazy" class="ProductHeader-img">
+                <img src="assets/simbolo-attikstudio.svg" alt="Símbolo AttikStudio" loading="lazy"
+                    class="ProductHeader-img">
             </div>
             <div class="ProductHeader-textWrapper">
-                <h2 class="ProductHeader-h2">Duna</h2>
+                <h1 class="ProductHeader-h1">Duna</h1>
                 <a href="tienda.html" class="Button">
-                    <img src="assets/arrow.svg" alt="Arrow" loading="lazy" class="Button-symbol">
+                    <img src="assets/arrow.svg" alt="Flecha" loading="lazy" class="Button-symbol">
                     <span class="Button-text">Volver a la tienda</span>
                 </a>
             </div>
@@ -75,12 +78,16 @@
 
         <section class="FeaturedSection">
             <div class="FeaturedSection-imgWrapper">
-                <img src="assets/duna-03.jpg" alt="Duna Imagen Detalle" loading="lazy" class="FeaturedSection-img">
+                <img src="assets/duna.jpg" alt="Duna imagen principal" loading="lazy" class="FeaturedSection-img">
                 <div class="FeaturedSection-imgSmallWrapper">
-                    <img src="assets/duna.jpg" alt="Imagen principal" loading="lazy" class="FeaturedSection-imgSmall">
-                    <img src="assets/duna-02.jpg" alt="Imagen lateral" loading="lazy" class="FeaturedSection-imgSmall">
-                    <img src="assets/duna-03.jpg" alt="Imagen detalle" loading="lazy" class="FeaturedSection-imgSmall">
-                    <img src="assets/duna-04.jpg" alt="Imagen respaldo" loading="lazy" class="FeaturedSection-imgSmall">
+                    <img src="assets/duna.jpg" alt="Duna imagen principal" loading="lazy"
+                        class="FeaturedSection-imgSmall">
+                    <img src="assets/duna-02.jpg" alt="Duna imagen lateral " loading="lazy"
+                        class="FeaturedSection-imgSmall">
+                    <img src="assets/duna-03.jpg" alt="Duna imagen respaldo" loading="lazy"
+                        class="FeaturedSection-imgSmall">
+                    <img src="assets/duna-04.jpg" alt="Duna imagen detalle" loading="lazy"
+                        class="FeaturedSection-imgSmall">
                 </div>
             </div>
             <div class="FeaturedSection-textWrapper">
@@ -93,37 +100,38 @@
                 </p>
                 <div class="FeaturedSection-colors">
                     <div class="ColorWrapper">
-                        <div class="Color White"></div>
-                        <div class="Color GoldenOchre Color--selected">
-                            <span class="Line Line-1"></span>
-                            <span class="Line Line-2"></span>
+                        <div class="Color Color--white"></div>
+                        <div class="Color Color--ochreGolden Color--selected">
+                            <span class="Line Line--1"></span>
+                            <span class="Line Line--2"></span>
                         </div>
-                        <div class="Color DarkBurgundy"></div>
+                        <div class="Color Color--burdeos"></div>
                     </div>
                     <span class="ColorName">Mostaza</span>
                 </div>
-                <h4 class="FeaturedSection-secondaryTitle">Especificaciones técnicas</h3>
-                    <p class="FeaturedSection-secondaryContent">estructura de acero cromado. asiento y respaldo
-                        acolchados
-                        con tapizado texturizado de alta calidad.</p>
-                    <span class="FeaturedSection-productLabel">
-                        <span class="ProductLabel-title">Dimensiones: </span>52 x 58 x 82 cm
-                    </span>
-                    <a href="assets/Ficha_tecnica_Duna.pdf" target="_blank" rel="noopener noreferrer" class="FeaturedSection-downloadButton">
-                        <img src="assets/download.svg" alt="Símbolo Descargar" loading="lazy" class="DownloadButton-img">
-                        <span class="DownloadButton-span">Descargar ficha técnica</span>
-                    </a>
-                    <div class="FeaturedSection-purchase">
-                        <div class="FeaturedSection-purchaseQuantity">
-                            <span class="Quantity">Cantidad</span>
-                            <input type="number" id="cantidad" value="1" min="1">
-                        </div>
-                        <div class="Price">720&nbsp;€</div>
+                <h4 class="FeaturedSection-secondaryTitle">Especificaciones técnicas</h4>
+                <p class="FeaturedSection-secondaryContent">estructura de acero cromado. asiento y respaldo
+                    acolchados
+                    con tapizado texturizado de alta calidad.</p>
+                <span class="FeaturedSection-productLabel">
+                    <span class="ProductLabel-title">Dimensiones: </span>52 x 58 x 82 cm
+                </span>
+                <a href="assets/ficha-tecnica-duna.pdf" target="_blank" rel="noopener noreferrer"
+                    class="FeaturedSection-downloadButton">
+                    <img src="assets/download.svg" alt="Descargar" loading="lazy" class="DownloadButton-img">
+                    <span class="DownloadButton-span">Descargar ficha técnica</span>
+                </a>
+                <div class="FeaturedSection-purchase">
+                    <div class="FeaturedSection-purchaseQuantity">
+                        <span class="Quantity">Cantidad</span>
+                        <input type="number" id="cantidad" value="1" min="1">
                     </div>
+                    <div class="Price">720&nbsp;€</div>
+                </div>
             </div>
             <div class="Button">
                 <a href="carrito.html" class="Button-cart">
-                    <img src="assets/arrow.svg" alt="Arrow" loading="lazy" class="Button-symbol">
+                    <img src="assets/arrow.svg" alt="Flecha" loading="lazy" class="Button-symbol">
                     <span class="Button-text">Añadir al carrito</span>
                 </a>
             </div>
@@ -138,50 +146,62 @@
             <div class="RelatedSection-productWrapper">
                 <article class="Product-article">
                     <div class="Product-imgWrapper">
-                        <img src="assets/vela.jpg" alt="Sillón Cromado Vela" loading="lazy" class="Product-img">
-                        <div class="Product-colors">
-                            <div class="Product-color Blanco"></div>
-                            <div class="Product-color VerdeMusgo"></div>
-                            <div class="Product-color BurdeosOscuro"></div>
-                        </div>
+                        <a href="vela.html" class="Product-a">
+                            <img src="assets/vela.jpg" alt="Sillón Cromado Vela" loading="lazy" class="Product-img">
+                            <div class="Product-colors">
+                                <div class="Product-color Product-color--white"></div>
+                                <div class="Product-color Product-color--greenMoss"></div>
+                                <div class="Product-color Product-color--burdeos"></div>
+                            </div>
+                        </a>
                     </div>
                     <div class="Product-info">
-                        <div class="Product-description">
-                            <h3 class="Product-descriptionH3">Vela</h3>
-                            <p class="Product-descriptionP">Sillón cromado</p>
-                        </div>
+                        <a href="vela.html" class="Product-infoA">
+                            <div class="Product-description">
+                                <h3 class="Product-descriptionH3">Vela</h3>
+                                <p class="Product-descriptionP">Sillón cromado</p>
+                            </div>
+                        </a>
                         <span class="Product-span">790 €</span>
                     </div>
                 </article>
                 <article class="Product-article">
                     <div class="Product-imgWrapper">
-                        <img src="assets/riva.jpg" alt="Silla de Ratán Riva" loading="lazy" class="Product-img">
-                        <div class="Product-colors">
-                            <div class="Product-color CremaAlmendra"></div>
-                        </div>
+                        <a href="riva.html" class="Product-a">
+                            <img src="assets/riva.jpg" alt="Silla de Ratán Riva" loading="lazy" class="Product-img">
+                            <div class="Product-colors">
+                                <div class="Product-color Product-color--creamAlmond"></div>
+                            </div>
+                        </a>
                     </div>
                     <div class="Product-info">
-                        <div class="Product-description">
-                            <h3 class="Product-descriptionH3">Riva</h3>
-                            <p class="Product-descriptionP">Silla de ratán</p>
-                        </div>
+                        <a href="riva.html" class="Product-infoA">
+                            <div class="Product-description">
+                                <h3 class="Product-descriptionH3">Riva</h3>
+                                <p class="Product-descriptionP">Silla de ratán</p>
+                            </div>
+                        </a>
                         <span class="Product-span">650 €</span>
                     </div>
                 </article>
                 <article class="Product-article">
                     <div class="Product-imgWrapper">
-                        <img src="assets/nara.jpg" alt="Sillón Tapizado Nara" loading="lazy" class="Product-img">
-                        <div class="Product-colors">
-                            <div class="Product-color BlancoNiebla"></div>
-                            <div class="Product-color BurdeosOscuro"></div>
-                            <div class="Product-color NegroCarbon"></div>
-                        </div>
+                        <a href="nara.html" class="Product-a">
+                            <img src="assets/nara.jpg" alt="Sillón Tapizado Nara" loading="lazy" class="Product-img">
+                            <div class="Product-colors">
+                                <div class="Product-color Product-color--whiteMist"></div>
+                                <div class="Product-color Product-color--burdeos"></div>
+                                <div class="Product-color Product-color--blackCharcoal"></div>
+                            </div>
+                        </a>
                     </div>
                     <div class="Product-info">
-                        <div class="Product-description">
-                            <h3 class="Product-descriptionH3">Nara</h3>
-                            <p class="Product-descriptionP">Sillón tapizado</p>
-                        </div>
+                        <a href="nara.html" class="Product-infoA">
+                            <div class="Product-description">
+                                <h3 class="Product-descriptionH3">Nara</h3>
+                                <p class="Product-descriptionP">Sillón tapizado</p>
+                            </div>
+                        </a>
                         <span class="Product-span">695 €</span>
                     </div>
                 </article>
@@ -189,14 +209,15 @@
         </div>
     </main>
 
-<!-- PIE -->
+    <!-- PIE -->
 
     <footer class="Footer">
         <div class="Footer-logos">
             <a href="index.html">
-                <img src="assets/logo-attikstudio-positive.svg" alt="Logo AttikStudio" loading="lazy" class="Footer-imgLogo">
+                <img src="assets/logo-attikstudio-positive.svg" alt="Logo AttikStudio" loading="lazy"
+                    class="Footer-imgLogo">
             </a>
-            <img src="assets/simbolo-attikstudio.svg" alt="Symbol AttikStudio" loading="lazy" class="Footer-imgSymbol">
+            <img src="assets/simbolo-attikstudio.svg" alt="Símbolo AttikStudio" loading="lazy" class="Footer-imgSymbol">
         </div>
         <div class="Footer-socials">
             <span class="Socials-span">Échanos un vistazo</span>

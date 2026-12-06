@@ -8,6 +8,15 @@
     --burdeos: #780000;
     --greenMint: #E0EEE6;
     --greenSage: #a8ceb9;
+    --white: #ffffff;
+    --darkForestGreen: #2D4F31;
+    --black: #000000;
+    --whiteMist: #ECE2E2;
+    --blackCharcoal: #111111;
+    --greenMoss: #585A41;
+    --greySlate: #7C7C7C;
+    --creamAlmond: #EEDAC4;
+    --ochreGolden: #D19A5F;
 
 }
 
@@ -100,15 +109,11 @@ body {
 
 h1 {
     font-family: "Special Gothic", sans-serif;
-    font-size: clamp(3.65rem, 4.8vw, 6.5rem);
+    font-size: clamp(1.8rem, 2.37vw, 3.21rem);
     font-weight: 400;
     font-style: normal;
     text-transform: uppercase;
     letter-spacing: 3px;
-    line-height: 1.5;
-    text-decoration: underline;
-    text-decoration-thickness: 2px;
-    text-underline-offset: 0.35em;
 }
 
 h2 {
@@ -284,15 +289,9 @@ p {
     }
 }
 
-.Header-liLeft {}
-
-.Header-aLeft {}
-
 .Header-aLeft--bold {
     font-weight: 600;
 }
-
-.Header-ulRight {}
 
 .Header-liRight {
     display: flex;
@@ -301,8 +300,6 @@ p {
     align-items: center;
     gap: 1.25rem;
 }
-
-.Header-aRight {}
 
 /* SOBRE NOSOTROS */
 
@@ -422,8 +419,6 @@ p {
         font-size: clamp(1.2rem, 1.33vw, 1.45rem);
         letter-spacing: 3px;
     }
-
-    .Approach-h3 {}
 
     .Approach-p {
         padding-top: 1.875rem;
@@ -592,8 +587,6 @@ p {
         margin: 0 2.5rem;
         gap: 1.25rem;
 
-        label {}
-
         textarea {
             width: 35.625rem;
             min-height: 6.25rem;
@@ -611,8 +604,6 @@ p {
         justify-content: center;
         align-items: center;
         gap: 1.25rem;
-
-        label {}
 
         textarea {
             width: 25.375rem;
@@ -647,10 +638,6 @@ p {
         width: 7px;
     }
 
-    .Button-text {}
-
-    .ContactForm-a {}
-
     .ContactForm-map {
         width: 100%;
         min-height: 100%;
@@ -662,8 +649,6 @@ p {
         grid-column: 1/-1;
     }
 
-    .ContactForm-informationUl {}
-
     .ContactForm-informationLi {
         width: 100%;
         min-height: 7.5rem;
@@ -671,8 +656,6 @@ p {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
     }
-
-
 
     .ContactForm-informationA {
         width: 100%;
@@ -814,10 +797,6 @@ p {
         gap: 1.875rem;
     }
 
-    .Socials-li {}
-
-    .Socials-a {}
-
     .Socials-img {
 
         height: 2.5rem;
@@ -830,8 +809,6 @@ p {
         flex: row nowrap;
         justify-content: start;
         align-items: end;
-
-
     }
 
     .ContactLegals-ul {
@@ -849,8 +826,6 @@ p {
         letter-spacing: 3px;
         text-transform: lowercase;
     }
-
-    .ContactLegals-a {}
 
     .ContactLegals-form {
         display: flex;

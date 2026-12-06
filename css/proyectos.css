@@ -8,6 +8,15 @@
     --burdeos: #780000;
     --greenMint: #E0EEE6;
     --greenSage: #a8ceb9;
+    --white: #ffffff;
+    --darkForestGreen: #2D4F31;
+    --black: #000000;
+    --whiteMist: #ECE2E2;
+    --blackCharcoal: #111111;
+    --greenMoss: #585A41;
+    --greySlate: #7C7C7C;
+    --creamAlmond: #EEDAC4;
+    --ochreGolden: #D19A5F;
 
 }
 
@@ -100,15 +109,11 @@ body {
 
 h1 {
     font-family: "Special Gothic", sans-serif;
-    font-size: clamp(3.65rem, 4.8vw, 6.5rem);
+    font-size: clamp(1.8rem, 2.37vw, 3.21rem);
     font-weight: 400;
     font-style: normal;
     text-transform: uppercase;
     letter-spacing: 3px;
-    line-height: 1.5;
-    text-decoration: underline;
-    text-decoration-thickness: 2px;
-    text-underline-offset: 0.35em;
 }
 
 h2 {
@@ -283,15 +288,9 @@ p {
     }
 }
 
-.Header-liLeft {}
-
-.Header-aLeft {}
-
 .Header-aLeft--bold {
     font-weight: 600;
 }
-
-.Header-ulRight {}
 
 .Header-liRight {
     display: flex;
@@ -300,8 +299,6 @@ p {
     align-items: center;
     gap: 1.25rem;
 }
-
-.Header-aRight {}
 
 /* CABECERA PROYECTOS */
 
@@ -329,7 +326,7 @@ p {
         grid-template-rows: 1fr 4.375rem;
     }
 
-    .ProjectsHeader-h2 {
+    .ProjectsHeader-h1 {
         padding: 2.5rem;
     }
 
@@ -351,23 +348,6 @@ p {
         height: 0.625rem;
         rotate: 180deg;
     }
-
-    .Button-text {}
-
-    @media (max-width: 810px) {
-        grid-template-columns: 1fr;
-
-        .SelectedProductsHeader-imgWrapper {
-            display: none;
-        }
-
-        .SelectedProductsHeader-textWrapper {
-            width: 100%;
-            grid-template-columns: 1fr;
-            grid-template-rows: 1fr 4.375rem;
-        }
-    }
-
 }
 
 /* LISTADO PROYECTOS */
@@ -526,8 +506,6 @@ p {
             height: 0.625rem;
             rotate: 90deg;
         }
-
-        .Button-text {}
     }
 
 }
@@ -625,10 +603,6 @@ p {
         gap: 1.875rem;
     }
 
-    .Socials-li {}
-
-    .Socials-a {}
-
     .Socials-img {
 
         height: 2.5rem;
@@ -660,8 +634,6 @@ p {
         letter-spacing: 3px;
         text-transform: lowercase;
     }
-
-    .ContactLegals-a {}
 
     .ContactLegals-form {
         display: flex;

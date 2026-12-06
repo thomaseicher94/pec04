@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artículo Riva - AttikStudio</title>
+    <meta name="description"
+        content="Descubre Riva, una silla de ratán y acero cromado que establece un diálogo entre la tradición artesanal y el diseño contemporáneo.">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="stylesheet" href="css/riva.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Special+Gothic:wght@400..700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- CABECERA -->
+
+    <header class="Header">
+        <a href="index.html" class="Header-a">
+            <img src="assets/logo-attikstudio-negative.svg" alt="AttikStudio Logo" loading="lazy" class="Header-img">
+        </a>
+        <nav class="Header-nav">
+            <button class="Header-hamburger" aria-label="Abrir menú" aria-expanded="false">
+                <span class="Line"></span>
+                <span class="Line"></span>
+                <span class="Line"></span>
+            </button>
+            <ul class="Header-ulLeft">
+                <li class="Header-liLeft">
+                    <a href="index.html" class="Header-aLeft">Home</a>
+                </li>
+                <li class="Header-liLeft">
+                    <a href="tienda.html" class="Header-aLeft Header-aLeft--bold">Tienda</a>
+                </li>
+                <li class="Header-liLeft">
+                    <a href="proyectos.html" class="Header-aLeft">Proyectos</a>
+                </li>
+                <li class="Header-liLeft">
+                    <a href="nosotros.html" class="Header-aLeft">Nosotros</a>
+                </li>
+            </ul>
+            <ul class="Header-ulRight">
+                <li class="Header-liRight">
+                    <a href="carrito.html" class="Header-aRight">Carrito</a>
+                </li>
+            </ul>
+            <a href="carrito.html" class="Header-cartSymbol">
+                <img src="assets/bag-red.svg" alt="Carrito" class="Header-cartImg">
+            </a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- CABECERA PRODUCTO -->
+
+        <div class="ProductHeader">
+            <div class="ProductHeader-imgWrapper">
+                <img src="assets/simbolo-attikstudio.svg" alt="Símbolo AttikStudio" loading="lazy"
+                    class="ProductHeader-img">
+            </div>
+            <div class="ProductHeader-textWrapper">
+                <h1 class="ProductHeader-h1">Riva</h1>
+                <a href="tienda.html" class="Button">
+                    <img src="assets/arrow.svg" alt="Flecha" loading="lazy" class="Button-symbol">
+                    <span class="Button-text">Volver a la tienda</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- PRODUCTO DESTACADO -->
+
+        <section class="FeaturedSection">
+            <div class="FeaturedSection-imgWrapper">
+                <img src="assets/riva.jpg" alt="Riva imagen principal" loading="lazy" class="FeaturedSection-img">
+                <div class="FeaturedSection-imgSmallWrapper">
+                    <img src="assets/riva.jpg" alt="Riva imagen principal" loading="lazy"
+                        class="FeaturedSection-imgSmall">
+                    <img src="assets/riva-02.jpg" alt="Riva imagen lateral " loading="lazy"
+                        class="FeaturedSection-imgSmall">
+                    <img src="assets/riva-03.jpg" alt="Riva imagen respaldo" loading="lazy"
+                        class="FeaturedSection-imgSmall">
+                    <img src="assets/riva-04.jpg" alt="Duna imagen detalle" loading="lazy"
+                        class="FeaturedSection-imgSmall">
+                </div>
+            </div>
+            <div class="FeaturedSection-textWrapper">
+                <h3 class="FeaturedSection-mainTitle">Un clásico reinterpretado</h3>
+                <p class="FeaturedSection-description">La silla Riva recupera la esencia del diseño clásico mediante una
+                    combinación de ratán, madera y acero cromado. Su estructura en voladizo aporta ligereza visual,
+                    mientras que el asiento y el respaldo trenzados introducen una textura natural y delicada. Una pieza
+                    de carácter atemporal que establece un diálogo entre tradición y modernidad, adaptándose a
+                    diferentes estilos de interiorismo.
+                </p>
+                <div class="FeaturedSection-colors">
+                    <div class="ColorWrapper">
+                        <div class="Color Color--creamAlmond Color--selected">
+                            <span class="Line Line--1"></span>
+                            <span class="Line Line--2"></span>
+                        </div>
+                    </div>
+                    <span class="ColorName">Crema almendra</span>
+                </div>
+                <h4 class="FeaturedSection-secondaryTitle">Especificaciones técnicas</h4>
+                <p class="FeaturedSection-secondaryContent">Estructura tubular de acero cromado en voladizo. Asiento y
+                    respaldo de ratán trenzado con marco de madera.</p>
+                <span class="FeaturedSection-productLabel">
+                    <span class="ProductLabel-title">Dimensiones: </span>47 x 55 x 82 cm
+                </span>
+                <a href="assets/ficha-tecnica-riva.pdf" target="_blank" rel="noopener noreferrer"
+                    class="FeaturedSection-downloadButton">
+                    <img src="assets/download.svg" alt="Descargar" loading="lazy" class="DownloadButton-img">
+                    <span class="DownloadButton-span">Descargar ficha técnica</span>
+                </a>
+                <div class="FeaturedSection-purchase">
+                    <div class="FeaturedSection-purchaseQuantity">
+                        <span class="Quantity">Cantidad</span>
+                        <input type="number" id="cantidad" value="1" min="1">
+                    </div>
+                    <div class="Price">650&nbsp;€</div>
+                </div>
+            </div>
+            <div class="Button">
+                <a href="carrito.html" class="Button-cart">
+                    <img src="assets/arrow.svg" alt="Flecha" loading="lazy" class="Button-symbol">
+                    <span class="Button-text">Añadir al carrito</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- PRODUCTOS RELACIONADOS -->
+
+        <div class="RelatedSection">
+            <div class="RelatedSection-title">
+                <h2 class="RelatedSection-h2">Piezas que inspiran</h2>
+            </div>
+            <div class="RelatedSection-productWrapper">
+                <article class="Product-article">
+                    <div class="Product-imgWrapper">
+                        <a href="vela.html" class="Product-a">
+                            <img src="assets/vela.jpg" alt="Sillón Cromado Vela" loading="lazy" class="Product-img">
+                            <div class="Product-colors">
+                                <div class="Product-color Product-color--white"></div>
+                                <div class="Product-color Product-color--greenMoss"></div>
+                                <div class="Product-color Product-color--burdeos"></div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="Product-info">
+                        <a href="vela.html" class="Product-infoA">
+                            <div class="Product-description">
+                                <h3 class="Product-descriptionH3">Vela</h3>
+                                <p class="Product-descriptionP">Sillón cromado</p>
+                            </div>
+                        </a>
+                        <span class="Product-span">790 €</span>
+                    </div>
+                </article>
+                <article class="Product-article">
+                    <div class="Product-imgWrapper">
+                        <a href="duna.html" class="Product-a">
+                            <img src="assets/duna.jpg" alt="Silla Tapizada Cromada Duna" loading="lazy" class="Product-img">
+                            <div class="Product-colors">
+                                <div class="Product-color Product-color--white"></div>
+                                <div class="Product-color Product-color--ochreGolden"></div>
+                                <div class="Product-color Product-color--burdeos"></div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="Product-info">
+                        <a href="duna.html" class="Product-infoA">
+                            <div class="Product-description">
+                                <h3 class="Product-descriptionH3">Duna</h3>
+                                <p class="Product-descriptionP">Silla tapizada cromada</p>
+                            </div>
+                        </a>
+                        <span class="Product-span">720 €</span>
+                    </div>
+                </article>
+                <article class="Product-article">
+                    <div class="Product-imgWrapper">
+                        <a href="nara.html" class="Product-a">
+                            <img src="assets/nara.jpg" alt="Sillón Tapizado Nara" loading="lazy" class="Product-img">
+                            <div class="Product-colors">
+                                <div class="Product-color Product-color--whiteMist"></div>
+                                <div class="Product-color Product-color--burdeos"></div>
+                                <div class="Product-color Product-color--blackCharcoal"></div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="Product-info">
+                        <a href="nara.html" class="Product-infoA">
+                            <div class="Product-description">
+                                <h3 class="Product-descriptionH3">Nara</h3>
+                                <p class="Product-descriptionP">Sillón tapizado</p>
+                            </div>
+                        </a>
+                        <span class="Product-span">695 €</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </main>
+
+    <!-- PIE -->
+
+    <footer class="Footer">
+        <div class="Footer-logos">
+            <a href="index.html">
+                <img src="assets/logo-attikstudio-positive.svg" alt="Logo AttikStudio" loading="lazy"
+                    class="Footer-imgLogo">
+            </a>
+            <img src="assets/simbolo-attikstudio.svg" alt="Símbolo AttikStudio" loading="lazy" class="Footer-imgSymbol">
+        </div>
+        <div class="Footer-socials">
+            <span class="Socials-span">Échanos un vistazo</span>
+            <ul class="Socials-ul">
+                <li class="Socials-li">
+                    <a href="https://www.instagram.com" class="Socials-a" target="_blank" rel="noopener noreferrer">
+                        <img src="assets/instagram.svg" alt="Instagram" loading="lazy" class="Socials-img">
+                    </a>
+                </li>
+                <li class="Socials-li">
+                    <a href="https://www.facebook.com" class="Socials-a" target="_blank" rel="noopener noreferrer">
+                        <img src="assets/facebook.svg" alt="Facebook" loading="lazy" class="Socials-img">
+                    </a>
+                </li>
+                <li class="Socials-li">
+                    <a href="https://www.linkedin.com" class="Socials-a" target="_blank" rel="noopener noreferrer">
+                        <img src="assets/linkedin.svg" alt="Linkedin" loading="lazy" class="Socials-img">
+                    </a>
+                </li>
+                <li class="Socials-li">
+                    <a href="https://www.behance.net" class="Socials-a" target="_blank" rel="noopener noreferrer">
+                        <img src="assets/behance.svg" alt="Behance" loading="lazy" class="Socials-img">
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <div class="Footer-contactLegals">
+            <ul class="ContactLegals-ul">
+                <li class="ContactLegals-li">
+                    <form action="/suscripcion" method="POST" class="ContactLegals-form">
+                        <label for="email-newsletter">Newsletter</label>
+                        <input type="email" id="email-newsletter" name="email" placeholder="Introduce tu email"
+                            required>
+                        <button type="submit">Enviar</button>
+                    </form>
+                </li>
+                <li class="ContactLegals-li">
+                    <a href="nosotros.html" class="ContactLegals-a">Contacto</a>
+                </li>
+                <li class="ContactLegals-li">
+                    <a href="politica-de-privacidad.html" class="Contact-legalsA">Política de privacidad</a>
+                </li>
+            </ul>
+        </div>
+    </footer>
+
+</body>
+
+</html>

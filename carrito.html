@@ -1,12 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Carrito - AttikStudio</title>
+    <meta name="description"
+        content="Consulta tus productos seleccionados y envía una solicitud personalizada para incorporar las piezas de ATTIKO Studio a tus espacios.">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
     <link rel="stylesheet" href="css/carrito.css">
-
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -33,7 +35,7 @@
                     <a href="index.html" class="Header-aLeft">Home</a>
                 </li>
                 <li class="Header-liLeft">
-                    <a href="tienda.html" class="Header-aLeft Header-aLeft--bold">Tienda</a>
+                    <a href="tienda.html" class="Header-aLeft">Tienda</a>
                 </li>
                 <li class="Header-liLeft">
                     <a href="proyectos.html" class="Header-aLeft">Proyectos</a>
@@ -44,11 +46,11 @@
             </ul>
             <ul class="Header-ulRight">
                 <li class="Header-liRight">
-                    <a href="carrito.html" class="Header-aRight">Carrito</a>
+                    <a href="carrito.html" class="Header-aRight Header-aRight--bold">Carrito</a>
                 </li>
             </ul>
-            <a href="../pec04/carrito.html" class="Header-cartSymbol">
-                <img src="assets/bag-red.svg" alt="" class="Header-cartImg">
+            <a href="carrito.html" class="Header-cartSymbol">
+                <img src="assets/bag-red.svg" alt="Carrito" class="Header-cartImg">
             </a>
         </nav>
     </header>
@@ -64,90 +66,77 @@
                     class="SelectedProductsHeader-img">
             </div>
             <div class="SelectedProductsHeader-textWrapper">
-                <h2 class="SelectedProductsHeader-h2">Tu selección</h2>
+                <h1 class="SelectedProductsHeader-h1">Tu selección</h1>
                 <a href="tienda.html" class="Button">
-                    <img src="assets/arrow.svg" alt="Arrow" loading="lazy" class="Button-symbol">
+                    <img src="assets/arrow.svg" alt="Flecha" loading="lazy" class="Button-symbol">
                     <span class="Button-text">Volver a la tienda</span>
                 </a>
             </div>
         </div>
 
 
-  <!-- PRODUCTOS SELECCIONADOS -->
+        <!-- PRODUCTOS SELECCIONADOS -->
 
-<div class="SelectedSection">
-    <div class="SelectedSection-productWrapper">
+        <div class="SelectedSection">
+            <div class="SelectedSection-productWrapper">
 
-        <!-- PRODUCTO 1 VELA -->
+                <!-- PRODUCTO 1 VELA -->
 
-        <article class="Product-article">
-            <div class="Product-imgWrapper">
-                <a href="duna.html" class="Product-a">
-                    <img src="assets/vela.jpg" alt="Sillón Cromado Vela" loading="lazy" class="Product-img">
-                    <div class="Product-colors">
-                        <div class="Product-color Blanco"></div>
-                        <div class="Product-color VerdeMusgo"></div>
-                        <div class="Product-color BurdeosOscuro"></div>
+                <article class="Product-article">
+                    <div class="Product-imgWrapper">
+                        <a href="vela.html" class="Product-a">
+                            <img src="assets/vela.jpg" alt="Sillón Cromado Vela" loading="lazy" class="Product-img">
+                        </a>
                     </div>
-                </a>
-            </div>
-            <div class="Product-info">
-                <div class="Product-description">
-                    <h3 class="Product-descriptionH3">Vela <span class="Unidades">(1)</span></h3>
-                    <span class="Product-buttonDelete">Eliminar</span>
-                </div>
-                <span class="Product-span">790 €</span>
-            </div>
-        </article>
-
-        <!-- PRODUCTO 2 RIVA -->
-
-        <article class="Product-article">
-            <div class="Product-imgWrapper">
-                <a href="duna.html" class="Product-a">
-                    <img src="assets/riva.jpg" alt="Silla de Ratán Riva" loading="lazy" class="Product-img">
-                    <div class="Product-colors">
-                        <div class="Product-color CremaAlmendra"></div>
+                    <div class="Product-info">
+                        <div class="Product-description">
+                            <h3 class="Product-descriptionH3">Vela <span class="Unidades">(1)</span></h3>
+                            <span class="Product-buttonDelete">Eliminar</span>
+                        </div>
+                        <span class="Product-span">790 €</span>
                     </div>
-                </a>
-            </div>
-            <div class="Product-info">
-                <div class="Product-description">
-                    <h3 class="Product-descriptionH3">Riva <span class="Unidades">(1)</span></h3>
-                    <span class="Product-buttonDelete">Eliminar</span>
-                </div>
-                <span class="Product-span">650 €</span>
-            </div>
-        </article>
+                </article>
 
-        <!-- PRODUCTO 3 NARA -->
+                <!-- PRODUCTO 2 RIVA -->
 
-        <article class="Product-article">
-            <div class="Product-imgWrapper">
-                <a href="duna.html" class="Product-a">
-                    <img src="assets/nara.jpg" alt="Sillón Tapizado Nara" loading="lazy" class="Product-img">
-                    <div class="Product-colors">
-                        <div class="Product-color BlancoNiebla"></div>
-                        <div class="Product-color BurdeosOscuro"></div>
-                        <div class="Product-color NegroCarbon"></div>
+                <article class="Product-article">
+                    <div class="Product-imgWrapper">
+                        <a href="riva.html" class="Product-a">
+                            <img src="assets/riva.jpg" alt="Silla de Ratán Riva" loading="lazy" class="Product-img">
+                        </a>
                     </div>
-                </a>
-            </div>
-            <div class="Product-info">
-                <div class="Product-description">
-                    <h3 class="Product-descriptionH3">Nara <span class="Unidades">(1)</span></h3>
-                    <span class="Product-buttonDelete">Eliminar</span>
-                </div>
-                <span class="Product-span">695 €</span>
-            </div>
-        </article>
-    </div>
-    <div class="Product-amount">
-        <span class="Product-total">Total</span>
-        <span class="Product-euros">2.135 €</span>
-    </div>
+                    <div class="Product-info">
+                        <div class="Product-description">
+                            <h3 class="Product-descriptionH3">Riva <span class="Unidades">(1)</span></h3>
+                            <span class="Product-buttonDelete">Eliminar</span>
+                        </div>
+                        <span class="Product-span">650 €</span>
+                    </div>
+                </article>
 
-</div>
+                <!-- PRODUCTO 3 NARA -->
+
+                <article class="Product-article">
+                    <div class="Product-imgWrapper">
+                        <a href="nara.html" class="Product-a">
+                            <img src="assets/nara.jpg" alt="Sillón Tapizado Nara" loading="lazy" class="Product-img">
+                        </a>
+                    </div>
+                    <div class="Product-info">
+                        <div class="Product-description">
+                            <h3 class="Product-descriptionH3">Nara <span class="Unidades">(1)</span></h3>
+                            <span class="Product-buttonDelete">Eliminar</span>
+                        </div>
+                        <span class="Product-span">695 €</span>
+                    </div>
+                </article>
+            </div>
+            <div class="Product-amount">
+                <span class="Product-total">Total</span>
+                <span class="Product-euros">2.135 €</span>
+            </div>
+
+        </div>
 
         <!-- FORMULARIO -->
 
@@ -186,7 +175,7 @@
             </div>
             <div class="Form-submit">
                 <button class="Form-button" type="submit" form="solicitud">
-                    <img src="assets/arrow.svg" alt="Arrow" loading="lazy" class="Button-symbol">
+                    <img src="assets/arrow.svg" alt="Flecha" loading="lazy" class="Button-symbol">
                     <span class="Button-text">Enviar solicitud</span>
                 </button>
             </div>
@@ -199,9 +188,10 @@
     <footer class="Footer">
         <div class="Footer-logos">
             <a href="index.html">
-                <img src="assets/logo-attikstudio-positive.svg" alt="Logo AttikStudio" loading="lazy" class="Footer-imgLogo">
+                <img src="assets/logo-attikstudio-positive.svg" alt="Logo AttikStudio" loading="lazy"
+                    class="Footer-imgLogo">
             </a>
-            <img src="assets/simbolo-attikstudio.svg" alt="Symbol AttikStudio" loading="lazy" class="Footer-imgSymbol">
+            <img src="assets/simbolo-attikstudio.svg" alt="Símbolo AttikStudio" loading="lazy" class="Footer-imgSymbol">
         </div>
         <div class="Footer-socials">
             <span class="Socials-span">Échanos un vistazo</span>
