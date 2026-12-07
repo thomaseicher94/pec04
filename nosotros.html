@@ -9,6 +9,7 @@
         content="Conoce el equipo, la filosofía y la manera de entender el diseño de ATTIKO Studio, un estudio que explora nuevas formas de habitar los espacios.">
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
     <link rel="stylesheet" href="css/nosotros.css">
+    <script src="js/nosotros.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -26,13 +27,16 @@
         </a>
         <nav class="Header-nav">
             <button class="Header-hamburger" aria-label="Abrir menú" aria-expanded="false">
-                <span class="Line"></span>
-                <span class="Line"></span>
-                <span class="Line"></span>
+                <div class="Header-hamburgerIcon Header-hamburgerIcon--open">
+                    <img src="assets/open.svg" alt="Abrir menú" class="Header-hamburgerIconOpen">
+                </div>
+                <div class="Header-hamburgerIcon Header-hamburgerIcon--close">
+                    <img src="assets/close.svg" alt="Cerrar menú" class="Header-hamburgerIconClose">
+                </div>
             </button>
             <ul class="Header-ulLeft">
                 <li class="Header-liLeft">
-                    <a href="index.html" class="Header-aLeft">Home</a>
+                    <a href="index.html" class="Header-aLeft Header-aLeft--bold">Home</a>
                 </li>
                 <li class="Header-liLeft">
                     <a href="tienda.html" class="Header-aLeft">Tienda</a>
@@ -41,17 +45,16 @@
                     <a href="proyectos.html" class="Header-aLeft">Proyectos</a>
                 </li>
                 <li class="Header-liLeft">
-                    <a href="nosotros.html" class="Header-aLeft Header-aLeft--bold">Nosotros</a>
+                    <a href="nosotros.html" class="Header-aLeft">Nosotros</a>
                 </li>
             </ul>
             <ul class="Header-ulRight">
                 <li class="Header-liRight">
-                    <a href="carrito.html" class="Header-aRight">Carrito</a>
+                    <a href="carrito.html" class="Header-aRight">
+                        <img src="assets/bag.svg" alt="Carrito" class="Header-aRightImg">
+                    </a>
                 </li>
             </ul>
-            <a href="carrito.html" class="Header-cartSymbol">
-                <img src="assets/bag-red.svg" alt="Carrito" class="Header-cartImg">
-            </a>
         </nav>
     </header>
 
@@ -187,7 +190,7 @@
                             target="_blank" rel="noopener noreferrer">
                             <img src="assets/pin.svg" alt="Pin" loading="lazy" class="ContactForm-informationImg">
                             <span class="ContactForm-informationSpan ContactForm-informationSpanAdress">Carrer de Badia,
-                                15, Gracia
+                                15, Gracia <br>
                                 08012 Barcelona</span>
                         </a>
                     </li>

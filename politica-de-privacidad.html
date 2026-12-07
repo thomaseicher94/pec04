@@ -9,6 +9,7 @@
         content="Consulta la política de privacidad de AttikStudio y conoce cómo tratamos, protegemos y gestionamos tus datos personales.">
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
     <link rel="stylesheet" href="css/politica-de-privacidad.css">
+    <script src="js/politica-de-privacidad.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -24,9 +25,12 @@
         </a>
         <nav class="Header-nav">
             <button class="Header-hamburger" aria-label="Abrir menú" aria-expanded="false">
-                <span class="Line"></span>
-                <span class="Line"></span>
-                <span class="Line"></span>
+                <div class="Header-hamburgerIcon Header-hamburgerIcon--open">
+                    <img src="assets/open-red.svg" alt="Abrir menú" class="Header-hamburgerIconOpen">
+                </div>
+                <div class="Header-hamburgerIcon Header-hamburgerIcon--close">
+                    <img src="assets/close-red.svg" alt="Cerrar menú" class="Header-hamburgerIconClose">
+                </div>
             </button>
             <ul class="Header-ulLeft">
                 <li class="Header-liLeft">
@@ -44,12 +48,11 @@
             </ul>
             <ul class="Header-ulRight">
                 <li class="Header-liRight">
-                    <a href="carrito.html" class="Header-aRight">Carrito</a>
+                    <a href="carrito.html" class="Header-aRight">
+                        <img src="assets/bag-red.svg" alt="Carrito" class="Header-aRightImg">
+                    </a>
                 </li>
             </ul>
-            <a href="carrito.html" class="Header-cartSymbol">
-                <img src="assets/bag-red.svg" alt="Carrito" class="Header-cartImg">
-            </a>
         </nav>
     </header>
 

@@ -206,7 +206,8 @@ p {
         letter-spacing: 3px;
         text-transform: uppercase;
         text-shadow: 0 2px 6px rgb(from var(--darkForestGreen) r g b / 40%);
-        backdrop-filter: blur(8px);
+        backdrop-filter: blur(20px) brightness(80%);
+        
 
         display: flex;
         flex-flow: row nowrap;
@@ -219,68 +220,97 @@ p {
     @media (max-width:1110px) {
 
         .Header-nav {
-            gap: 40px;
+            display: flex;
+            flex-flow: row-reverse nowrap;
+            justify-content: end;
+            align-items: center;
+            gap: 2rem;
+            position: relative;
+            padding-right: 2.5rem;
         }
 
         .Header-ulLeft {
-            display: none;
+            width: auto;
+            color: var(--burdeos);
+            background-color: rgb(from var(--greenMint) r g b / 95%);
+            box-shadow: 0 0 20px 5px rgb(from var(--darkForestGreen) r g b / 10%);
+
+            position: absolute;
+            top: 100%;
+            right: 0;
+
+            display: flex;
+            flex-flow: column nowrap;
+            justify-content: start;
+            align-items: end;
+            gap: 2rem;
+            padding: 2.5rem 2.5rem 3rem 2.7rem;
+
+            transform: translateY(-5rem);
+            opacity: 0;
+            pointer-events: none;
+            transition: all .5s ease;
+        }
+
+        .Header-ulLeft.isVisible {
+            transform: translateY(8%);
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .Header-aLeft {
+            text-shadow: none;
+            text-decoration: underline;
+            text-decoration-thickness: 1px;
+            text-underline-offset: 1.25rem;
         }
 
         .Header-hamburger {
-            display: flex;
-        }
-
-        .Header-ulRight {
-            display: none;
-        }
-
-        .Header-cartSymbol {
             display: block;
         }
     }
 
-    @media (max-width:580px) {
-
-        .Header-nav {
-            justify-content: end;
+    @media (max-width:600px) {
+        .Header-img {
+            min-width:20rem;
         }
+    }
 
-        .Header-cartSymbol {
-            display: none;
+    @media (max-width:520px) {
+        .Header-img {
+            min-width:15rem;
+        }
+    }
+
+    @media (max-width:430px) {
+        .Header-img {
+            min-width:12.5rem;
         }
     }
 
 }
 
 .Header-hamburger {
-
     display: none;
-    flex-direction: column;
-    justify-content: space-between;
-    width: 1.875rem;
-    height: 1.375rem;
-
-    .Line {
-        width: 100%;
-        height: 1.5px;
-        background-color: var(--white);
-        filter: drop-shadow(0 0.125rem 0.25rem rgb(from var(--darkForestGreen) r g b / 40%));
-    }
 }
 
-
-
-.Header-cartSymbol {
-    display: none;
-
-    .Header-cartImg {
-        width: 33px;
-        min-width: 33px;
-        filter: drop-shadow(0 0.125rem 0.25rem rgb(from var(--darkForestGreen) r g b / 40%));
-    }
+.Header-hamburgerIcon--open {
+    display: block;
+    width: 25px
 }
 
+.Header-hamburgerIcon--close {
+    display: none;
+    width: 25px;
+}
 
+.Header-hamburger.isOpen .Header-hamburgerIcon--open {
+    display: none;
+}
+
+.Header-hamburger.isOpen .Header-hamburgerIcon--close {
+    display: block;
+}
 
 .Header-ulLeft {
     display: flex;
@@ -305,6 +335,13 @@ p {
     align-items: center;
     gap: 1.25rem;
 }
+
+.Header-aRightImg {
+    width: 33px;
+    min-width: 33px;
+    filter: drop-shadow(0 0.125rem 0.25rem rgb(from var(--darkForestGreen) r g b / 40%));
+}
+
 
 
 
