@@ -15,7 +15,7 @@
     --blackCharcoal: #111111;
     --greenMoss: #585A41;
     --greySlate: #7C7C7C;
-    --creamAlmond: #EEDAC4; 
+    --creamAlmond: #EEDAC4;
     --ochreGolden: #D19A5F;
 }
 
@@ -260,19 +260,19 @@ p {
 
     @media (max-width:600px) {
         .Header-img {
-            min-width:20rem;
+            min-width: 20rem;
         }
     }
 
     @media (max-width:520px) {
         .Header-img {
-            min-width:15rem;
+            min-width: 15rem;
         }
     }
 
     @media (max-width:430px) {
         .Header-img {
-            min-width:12.5rem;
+            min-width: 12.5rem;
         }
     }
 
@@ -372,6 +372,39 @@ p {
         align-items: center;
         gap: 2.5rem;
 
+        position: relative;
+    }
+
+    .ShopHeader-filterUl {
+        width: 12.5rem;
+
+        color: var(--burdeos);
+        background-color: rgb(from var(--greenMint) r g b / 95%);
+        box-shadow: 0 0 1.25rem 0.3125rem rgb(from var(--darkForestGreen) r g b / 10%);
+
+        position: absolute;
+        top: 100%;
+        right: 0%;
+        z-index: 1;
+
+        display: flex;
+        flex-flow: column nowrap;
+        justify-content: start;
+        align-items: start;
+        gap: 2rem;
+
+        padding: 2.5rem;
+
+        opacity: 0;
+        pointer-events: none;
+        transform: translateY(-2rem);
+        transition: all .5s ease;
+    }
+
+    .ShopHeader-filterUl.isVisible {
+        transform: translate(0);
+        opacity: 1;
+        pointer-events: auto;
     }
 
     .ShopHeader-filterSpan {

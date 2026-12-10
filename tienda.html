@@ -76,6 +76,27 @@
                         <img src="assets/arrow.svg" alt="Flecha" loading="lazy" class="ShopHeader-buttonSymbol">
                         <span class="ShopHeader-buttonText">Filtro</span>
                     </button>
+                    <ul class="ShopHeader-filterUl" id="filterMenu">
+                        <li class="ShopHeader-filterLi">
+                            <button class="ShopHeader-filterOption" data-filter="all">todos</button>
+                        </li>
+                        <li class="ShopHeader-filterLi">
+                            <button class="ShopHeader-filterOption"
+                                data-filter="chairs">sillas</button>
+                        </li>
+                        <li class="ShopHeader-filterLi">
+                            <button class="ShopHeader-filterOption"
+                                data-filter="tables">mesas</button>
+                        </li>
+                        <li class="ShopHeader-filterLi">
+                            <button class="ShopHeader-filterOption"
+                                data-filter="sofas">sofas</button>
+                        </li>
+                        <li class="ShopHeader-filterLi">
+                            <button class="ShopHeader-filterOption"
+                                data-filter="objects">objetos</button>
+                        </li>
+                    </ul>
                 </div>
             </div>
         </div>
@@ -87,7 +108,7 @@
 
                 <!-- PORODUCTO 1 NARA -->
 
-                <article class="Products-article">
+                <article class="Products-article" data-category="chairs">
                     <div class="Products-imgWrapper">
                         <a href="nara.html" class="Products-a">
                             <img src="assets/nara.jpg" alt="Sillón Tapizado Nara" loading="lazy" class="Products-img">
@@ -109,7 +130,7 @@
 
                 <!-- PORODUCTO 2 VELA -->
 
-                <article class="Products-article">
+                <article class="Products-article" data-category="chairs">
                     <div class="Products-imgWrapper">
                         <a href="vela.html" class="Products-a">
                             <img src="assets/vela.jpg" alt="Sillón Cromado Vela" loading="lazy" class="Products-img">
@@ -131,7 +152,7 @@
 
                 <!-- PORODUCTO 3 MILO -->
 
-                <article class="Products-article">
+                <article class="Products-article" data-category="chairs">
                     <div class="Products-imgWrapper">
                         <a href="milo.html" class="Products-a">
                             <img src="assets/milo.jpg" alt="Silla Bouclé Milo" loading="lazy" class="Products-img">
@@ -153,7 +174,7 @@
 
                 <!-- PORODUCTO 4 LINA -->
 
-                <article class="Products-article">
+                <article class="Products-article" data-category="chairs">
                     <div class="Products-imgWrapper">
                         <a href="lina.html" class="Products-a">
                             <img src="assets/lina.jpg" alt="Silla Lacada Lina" loading="lazy" class="Products-img">
@@ -174,7 +195,7 @@
 
                 <!-- PORODUCTO 5 BRUNA -->
 
-                <article class="Products-article">
+                <article class="Products-article" data-category="chairs">
                     <div class="Products-imgWrapper">
                         <a href="bruna.html" class="Products-a">
                             <img src="assets/bruna.jpg" alt="Silla Tapizada Bruna" loading="lazy" class="Products-img">
@@ -196,7 +217,7 @@
 
                 <!-- PORODUCTO 6 SIENA -->
 
-                <article class="Products-article">
+                <article class="Products-article" data-category="chairs">
                     <div class="Products-imgWrapper">
                         <a href="siena.html" class="Products-a">
                             <img src="assets/siena.jpg" alt="Sillón de Cuerda Siena" loading="lazy"
@@ -217,7 +238,7 @@
 
                 <!-- PORODUCTO 7 ARCO -->
 
-                <article class="Products-article">
+                <article class="Products-article" data-category="chairs">
                     <div class="Products-imgWrapper">
                         <a href="arco.html" class="Products-a">
                             <img src="assets/arco.jpg" alt="Sillón de Piel Arco" loading="lazy" class="Products-img">
@@ -239,7 +260,7 @@
 
                 <!-- PORODUCTO 8 RIVA -->
 
-                <article class="Products-article">
+                <article class="Products-article" data-category="chairs">
                     <div class="Products-imgWrapper">
                         <a href="riva.html" class="Products-a">
                             <img src="assets/riva.jpg" alt="Silla de Ratán Riva" loading="lazy" class="Products-img">
@@ -259,7 +280,7 @@
 
                 <!-- PORODUCTO 9 DUNA -->
 
-                <article class="Products-article">
+                <article class="Products-article" data-category="chairs">
                     <div class="Products-imgWrapper">
                         <a href="duna.html" class="Products-a">
                             <img src="assets/duna.jpg" alt="Silla Tapizada Cromada Duna" loading="lazy"
@@ -329,18 +350,17 @@
         <div class="Footer-contactLegals">
             <ul class="ContactLegals-ul">
                 <li class="ContactLegals-li">
-                    <form action="/suscripcion" method="POST" class="ContactLegals-form">
-                        <label for="email-newsletter">Newsletter</label>
-                        <input type="email" id="email-newsletter" name="email" placeholder="Introduce tu email"
-                            required>
-                        <button type="submit">Enviar</button>
+                    <form id="newsletterForm" class="ContactLegals-form">
+                        <label for="newsletterEmail">Newsletter</label>
+                        <input type="email" id="newsletterEmail" name="email" placeholder="introduce tu email" required>
+                        <button type="submit">enviar</button>
                     </form>
                 </li>
                 <li class="ContactLegals-li">
-                    <a href="nosotros.html" class="ContactLegals-a">Contacto</a>
+                    <a href="nosotros.html#contact" class="ContactLegals-a">Contacto</a>
                 </li>
                 <li class="ContactLegals-li">
-                    <a href="politica-de-privacidad.html" class="Contact-legalsA">Política de privacidad</a>
+                    <a href="politica-de-privacidad.html" class="ContactLegals-a">Política de privacidad</a>
                 </li>
             </ul>
         </div>

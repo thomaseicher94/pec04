@@ -147,43 +147,44 @@
             <div class="SelectedProductsForm-title">
                 <h2 class="SelectedProductsForm-h2">Enviar solicitud</h2>
             </div>
-            <div class="SelectedProductsForm-content">
-                <div class="SelectedProductsForm-info">
-                    <p class="SelectedProductsForm-p">
-                        resolvemos tus dudas, confirmamos
-                        la disponibilidad y te mandamos el
-                        presupuesto con un enlace de pago
-                        seguro para que decidas. <br>
-                        <strong>100% sin compromiso.</strong>
-                    </p>
+            <form id="requestForm">
+                <div class="SelectedProductsForm-content">
+                    <div class="SelectedProductsForm-info">
+                        <p class="SelectedProductsForm-p">
+                            resolvemos tus dudas, confirmamos
+                            la disponibilidad y te mandamos el
+                            presupuesto con un enlace de pago
+                            seguro para que decidas. <br>
+                            <strong>100% sin compromiso.</strong>
+                        </p>
+                    </div>
+                    <div class="SelectedProductsForm-fields">
+                        <div class="SelectedProductsForm-field">
+                            <label for="name">nombre y apellidos*</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="SelectedProductsForm-field">
+                            <label for="email">correo electrónico*</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="SelectedProductsForm-field">
+                            <label for="telephone">teléfono</label>
+                            <input type="tel" id="telephone" name="telephone">
+                        </div>
+                    </div>
+                    <div class="SelectedProductsForm-message">
+                        <label for="message">¿dudas? escríbenos...</label>
+                        <textarea id="message" name="message"></textarea>
+                    </div>
                 </div>
-                <form class="SelectedProductsForm-fields">
-                    <div class="SelectedProductsForm-field">
-                        <label for="nombre">nombre y apellidos*</label>
-                        <input type="text" id="nombre" name="nombre" required>
-                    </div>
-                    <div class="SelectedProductsForm-field">
-                        <label for="correo">correo electrónico*</label>
-                        <input type="email" id="correo" name="correo" required>
-                    </div>
-                    <div class="SelectedProductsForm-field">
-                        <label for="telefono">teléfono</label>
-                        <input type="tel" id="telefono" name="telefono">
-                    </div>
-                </form>
-                <div class="SelectedProductsForm-message">
-                    <label for="Message">¿dudas? escríbenos...</label>
-                    <textarea id="Message" name="Message"></textarea>
+                <div class="Form-submit">
+                    <button class="Form-button" type="submit">
+                        <img src="assets/arrow.svg" alt="Flecha" loading="lazy" class="Button-symbol">
+                        <span class="Button-text">Enviar solicitud</span>
+                    </button>
                 </div>
-            </div>
-            <div class="Form-submit">
-                <button class="Form-button" type="submit" form="solicitud">
-                    <img src="assets/arrow.svg" alt="Flecha" loading="lazy" class="Button-symbol">
-                    <span class="Button-text">Enviar solicitud</span>
-                </button>
-            </div>
+            </form>
         </section>
-
     </main>
 
     <!-- PIE -->
@@ -224,18 +225,18 @@
         <div class="Footer-contactLegals">
             <ul class="ContactLegals-ul">
                 <li class="ContactLegals-li">
-                    <form action="/suscripcion" method="POST" class="ContactLegals-form">
-                        <label for="email-newsletter">Newsletter</label>
-                        <input type="email" id="email-newsletter" name="email" placeholder="Introduce tu email"
+                    <form id="newsletterForm" class="ContactLegals-form">
+                        <label for="newsletterEmail">Newsletter</label>
+                        <input type="email" id="newsletterEmail" name="email" placeholder="introduce tu email"
                             required>
-                        <button type="submit">Enviar</button>
+                        <button type="submit">enviar</button>
                     </form>
                 </li>
                 <li class="ContactLegals-li">
-                    <a href="nosotros.html" class="ContactLegals-a">Contacto</a>
+                    <a href="nosotros.html#contact" class="ContactLegals-a">Contacto</a>
                 </li>
                 <li class="ContactLegals-li">
-                    <a href="politica-de-privacidad.html" class="Contact-legalsA">Política de privacidad</a>
+                    <a href="politica-de-privacidad.html" class="ContactLegals-a">Política de privacidad</a>
                 </li>
             </ul>
         </div>

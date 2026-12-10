@@ -600,6 +600,8 @@ p {
     grid-template-columns: 2fr 1fr;
     grid-template-rows: 1fr 7.5rem;
 
+    scroll-margin-top: 6.25rem;
+
     .ContactForm-textWrapper {
         width: 100%;
         border-right: var(--borderSubtle);
@@ -651,7 +653,7 @@ p {
         align-items: center;
         gap: 1.25rem;
 
-        textarea {
+        input {
             width: 18rem;
             min-height: 1.875rem;
             background-color: var(--greenSage);

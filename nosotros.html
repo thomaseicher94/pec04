@@ -147,26 +147,26 @@
 
         <!-- FORMULARIO DE CONTACTO -->
 
-        <div class="ContactForm">
-            <div class="ContactForm-textWrapper">
+        <div class="ContactForm" id="contact">
+            <form id="contactForm" class="ContactForm-textWrapper">
                 <h2 class="ContactForm-h2">Formulario de contacto</h2>
                 <div class="ContactForm-inputWrapper">
                     <div class="ContactForm-message">
-                        <label for="Message">Cuéntanos qué tienes en mente...</label>
-                        <textarea id="Message" name="Message"></textarea>
+                        <label for="message">Cuéntanos qué tienes en mente...</label>
+                        <textarea id="message" name="message" required></textarea>
                     </div>
                     <div class="ContactForm-mail">
-                        <label for="Mail">Correo electrónico</label>
-                        <textarea id="Mail" name="Mail"></textarea>
+                        <label for="email">Correo electrónico</label>
+                        <input type="email" id="email" name="email" required>
                     </div>
                 </div>
                 <div class="ContactForm-submit">
-                    <button class="Button" type="submit" form="solicitud">
+                    <button class="Button" type="submit">
                         <img src="assets/arrow.svg" alt="Flecha" loading="lazy" class="Button-symbol">
                         <span class="Button-text">Enviar solicitud</span>
                     </button>
                 </div>
-            </div>
+            </form>
             <a href="https://maps.app.goo.gl/f29B9b9BQhVfA7US7" class="ContactForm-a" target="_blank"
                 rel="noopener noreferrer">
                 <img src="assets/mapa.svg" alt="Mapa AttikStudio" loading="lazy" class="ContactForm-map">
@@ -238,18 +238,18 @@
         <div class="Footer-contactLegals">
             <ul class="ContactLegals-ul">
                 <li class="ContactLegals-li">
-                    <form action="/suscripcion" method="POST" class="ContactLegals-form">
-                        <label for="email-newsletter">Newsletter</label>
-                        <input type="email" id="email-newsletter" name="email" placeholder="Introduce tu email"
+                    <form id="newsletterForm" class="ContactLegals-form">
+                        <label for="newsletterEmail">Newsletter</label>
+                        <input type="email" id="newsletterEmail" name="email" placeholder="introduce tu email"
                             required>
-                        <button type="submit">Enviar</button>
+                        <button type="submit">enviar</button>
                     </form>
                 </li>
                 <li class="ContactLegals-li">
-                    <a href="nosotros.html" class="ContactLegals-a">Contacto</a>
+                    <a href="nosotros.html#contact" class="ContactLegals-a">Contacto</a>
                 </li>
                 <li class="ContactLegals-li">
-                    <a href="politica-de-privacidad.html" class="Contact-legalsA">Política de privacidad</a>
+                    <a href="politica-de-privacidad.html" class="ContactLegals-a">Política de privacidad</a>
                 </li>
             </ul>
         </div>
