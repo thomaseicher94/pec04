@@ -7,9 +7,24 @@
     <title>Proyectos de interiorismo - AttikStudio</title>
     <meta name="description"
         content="Descubre nuestros proyectos de interiorismo, espacios que combinan identidad, equilibrio y sensibilidad a través de una mirada contemporánea al diseño.">
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://metatags.io/" />
+    <meta property="og:title" content="Proyectos de interiorismo  |  AttikStudio" />
+    <meta property="og:description"
+        content="Descubre nuestros proyectos de interiorismo, espacios que combinan identidad, equilibrio y sensibilidad a través de una mirada contemporánea al diseño." />
+    <meta property="og:image" content="https://metatags.io/images/meta-tags.png" />
+
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://metatags.io/" />
+    <meta property="twitter:title" content="Proyectos de interiorismo  |  AttikStudio" />
+    <meta property="twitter:description"
+        content="Descubre nuestros proyectos de interiorismo, espacios que combinan identidad, equilibrio y sensibilidad a través de una mirada contemporánea al diseño." />
+    <meta property="twitter:image" content="https://metatags.io/images/meta-tags.png" />
+
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
     <link rel="stylesheet" href="css/proyectos.css">
-    <script src="js/projectos.js" defer></script>
+    <script src="js/proyectos.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -69,10 +84,12 @@
             </div>
             <div class="ProjectsHeader-textWrapper">
                 <h1 class="ProjectsHeader-h1">Nuestra huella</h1>
-                <a href="index.html" class="Button">
-                    <img src="assets/arrow.svg" alt="Flecha" loading="lazy" class="Button-symbol">
-                    <span class="Button-text">Volver al inicio</span>
-                </a>
+                <div class="Button">
+                    <a href="index.html" class="Button-back">
+                        <img src="assets/arrow.svg" alt="Flecha" loading="lazy" class="Button-symbol">
+                        <span class="Button-text">Volver al inicio</span>
+                    </a>
+                </div>
             </div>
         </div>
 
@@ -83,7 +100,7 @@
             <!-- PROYECTO HOTEL BRUMA -->
 
             <li class="ProjectsUl-li">
-                <a href="" class="ProjectsUl-a">
+                <a href="proyectos.html#hotel-bruma" class="ProjectsUl-a">
                     <img src="assets/hotel-bruma.jpg" alt="Imagen Proyecto Hotel Bruma" loading="lazy"
                         class="ProjectsUl-img">
                     <span class="ProjectsUl-name">Hotel Bruma</span>
@@ -93,7 +110,7 @@
             <!-- PROYECTO CASA OLIVA -->
 
             <li class="ProjectsUl-li">
-                <a href="" class="ProjectsUl-a">
+                <a href="proyectos.html#casa-oliva" class="ProjectsUl-a">
                     <img src="assets/casa-oliva.jpg" alt="Imagen Proyecto Casa Oliva" loading="lazy"
                         class="ProjectsUl-img">
                     <span class="ProjectsUl-name">Casa Oliva</span>
@@ -103,7 +120,7 @@
             <!-- PROYECTO RISTORANTE LUME -->
 
             <li class="ProjectsUl-li">
-                <a href="" class="ProjectsUl-a">
+                <a href="proyectos.html#ristorante-lume" class="ProjectsUl-a">
                     <img src="assets/ristorante-lume.jpg" alt="Imagen Proyecto Ristorante Lume" loading="lazy"
                         class="ProjectsUl-img">
                     <span class="ProjectsUl-name">Ristorante Lume</span>
@@ -193,22 +210,22 @@
 
         <!-- PRESENTACIÓN PROYECTO HOTEL BRUMA -->
 
-        <article class="ProjectPresentation">
+        <article class="ProjectPresentation" id="hotel-bruma">
             <div class="ProjectPresentation-imgWrapper">
-                <img src="assets/hotel-bruma-01.jpg"
+                <img src="assets/hotel-bruma-dormitorio-general.jpg"
                     alt="Imagen grande Hotel Bruma: Habitación del Hotel Bruma con mobiliario de madera, tonos neutros y terraza"
                     loading="lazy" class="ProjectPresentation-mainImg">
                 <div class="ProjectPresentation-imgSmallWrapper">
-                    <img src="assets/hotel-bruma-01.jpg"
+                    <img src="assets/hotel-bruma-dormitorio-general.jpg"
                         alt="Habitación del Hotel Bruma con mobiliario de madera, tonos neutros y terraza"
                         loading="lazy" class="ProjectPresentation-imgSmall">
-                    <img src="assets/hotel-bruma-02.jpg"
+                    <img src="assets/hotel-bruma-restaurante-general.jpg"
                         alt="Restaurante del Hotel Bruma con arcos, mesas de madera y sillas tapizadas" loading="lazy"
                         class="ProjectPresentation-imgSmall">
-                    <img src="assets/hotel-bruma-03.jpg"
+                    <img src="assets/hotel-bruma-recepcion-general.jpg"
                         alt="Recepción del Hotel Bruma con mobiliario de formas orgánicas y materiales naturales"
                         loading="lazy" class="ProjectPresentation-imgSmall">
-                    <img src="assets/hotel-bruma-04.jpg"
+                    <img src="assets/hotel-bruma-sillon-detalle.jpg"
                         alt="Detalle del respaldo curvo de madera y tapizado en color crema de una silla" loading="lazy"
                         class="ProjectPresentation-imgSmall">
                 </div>
@@ -228,7 +245,7 @@
 
         <!-- PRESENTACIÓN PROYECTO CASA OLIVA -->
 
-        <article class="ProjectPresentation ProjectPresentation--descriptionLeft">
+        <article class="ProjectPresentation ProjectPresentation--descriptionLeft" id="casa-oliva">
             <div class="ProjectPresentation-textWrapper">
                 <h2 class="ProjectPresentation-h2">Casa Oliva</h2>
                 <div class="ProjectPresentation-description">
@@ -241,20 +258,20 @@
                 </div>
             </div>
             <div class="ProjectPresentation-imgWrapper">
-                <img src="assets/casa-oliva-01.jpg"
+                <img src="assets/casa-oliva-rincon-general.jpg"
                     alt="Imagen grande Casa Oliva: Rincón con silla de rejilla y estructura cromada junto a una mesa redonda"
                     loading="lazy" class="ProjectPresentation-mainImg">
                 <div class="ProjectPresentation-imgSmallWrapper">
-                    <img src="assets/casa-oliva-01.jpg"
+                    <img src="assets/casa-oliva-rincon-general.jpg"
                         alt="Rincón con silla de rejilla y estructura cromada junto a una mesa redonda" loading="lazy"
                         class="ProjectPresentation-imgSmall">
-                    <img src="assets/casa-oliva-02.jpg"
+                    <img src="assets/casa-oliva-salon-general.jpg"
                         alt="Salón de Casa Oliva con sofá modular, mesa circular y mobiliario en tonos naturales"
                         loading="lazy" class="ProjectPresentation-imgSmall">
-                    <img src="assets/casa-oliva-03.jpg"
+                    <img src="assets/casa-oliva-sillon-detalle.jpg"
                         alt="Detalle de una silla con estructura de madera curva y respaldo tapizado en crema"
                         loading="lazy" class="ProjectPresentation-imgSmall">
-                    <img src="assets/casa-oliva-04.jpg"
+                    <img src="assets/casa-oliva-comedor-general.jpg"
                         alt="Comedor de Casa Oliva con mesa de madera, sillas tapizadas y luz natural" loading="lazy"
                         class="ProjectPresentation-imgSmall">
                 </div>
@@ -263,18 +280,23 @@
 
         <!-- PRESENTACIÓN PROYECTO RISTORANTE LUME -->
 
-        <article class="ProjectPresentation">
+        <article class="ProjectPresentation" id="ristorante-lume">
             <div class="ProjectPresentation-imgWrapper">
-                <img src="assets/ristorante-lume-01.jpg" alt="Imagen grande Ristorante Lume: Interior del Ristorante Lume con sillas de rejilla, mesas de mármol y grandes ventanales" loading="lazy"
-                    class="ProjectPresentation-mainImg">
+                <img src="assets/ristorante-lume-comedor-general.jpg"
+                    alt="Imagen grande Ristorante Lume: Interior del Ristorante Lume con sillas de rejilla, mesas de mármol y grandes ventanales"
+                    loading="lazy" class="ProjectPresentation-mainImg">
                 <div class="ProjectPresentation-imgSmallWrapper">
-                    <img src="assets/ristorante-lume-01.jpg" alt="Interior del Ristorante Lume con sillas de rejilla, mesas de mármol y grandes ventanales" loading="lazy"
-                        class="ProjectPresentation-imgSmall">
-                    <img src="assets/ristorante-lume-02.jpg" alt="Mesa del Ristorante Lume junto a un banco tapizado en verde oliva y una pared de listones de madera" loading="lazy"
-                        class="ProjectPresentation-imgSmall">
-                    <img src="assets/ristorante-lume-03.jpg" alt="Detalle de una silla con respaldo de rejilla, estructura cromada y asiento verde oliva" loading="lazy"
-                        class="ProjectPresentation-imgSmall">
-                    <img src="assets/ristorante-lume-04.jpg" alt="Mesa alta circular con taburetes negros de rejilla e iluminación cálida" loading="lazy"
+                    <img src="assets/ristorante-lume-comedor-general.jpg"
+                        alt="Interior del Ristorante Lume con sillas de rejilla, mesas de mármol y grandes ventanales"
+                        loading="lazy" class="ProjectPresentation-imgSmall">
+                    <img src="assets/ristorante-lume-comedor-lateral.jpg"
+                        alt="Mesa del Ristorante Lume junto a un banco tapizado en verde oliva y una pared de listones de madera"
+                        loading="lazy" class="ProjectPresentation-imgSmall">
+                    <img src="assets/ristorante-lume-silla-detalle.jpg"
+                        alt="Detalle de una silla con respaldo de rejilla, estructura cromada y asiento verde oliva"
+                        loading="lazy" class="ProjectPresentation-imgSmall">
+                    <img src="assets/ristorante-lume-taburetes-general.jpg"
+                        alt="Mesa alta circular con taburetes negros de rejilla e iluminación cálida" loading="lazy"
                         class="ProjectPresentation-imgSmall">
                 </div>
             </div>
@@ -339,8 +361,7 @@
                 <li class="ContactLegals-li">
                     <form id="newsletterForm" class="ContactLegals-form">
                         <label for="newsletterEmail">Newsletter</label>
-                        <input type="email" id="newsletterEmail" name="email" placeholder="introduce tu email"
-                            required>
+                        <input type="email" id="newsletterEmail" name="email" placeholder="introduce tu email" required>
                         <button type="submit">enviar</button>
                     </form>
                 </li>

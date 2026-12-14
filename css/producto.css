@@ -15,7 +15,7 @@
     --blackCharcoal: #111111;
     --greenMoss: #585A41;
     --greySlate: #7C7C7C;
-    --creamAlmond: #EEDAC4; 
+    --creamAlmond: #EEDAC4;
     --ochreGolden: #D19A5F;
 
 }
@@ -118,6 +118,21 @@ h1 {
 
 h2 {
     font-family: "Special Gothic", sans-serif;
+    font-size: clamp(1.2rem, 1.33vw, 1.45rem);
+    font-weight: 700;
+    text-transform: lowercase;
+    letter-spacing: 3px;
+}
+
+h3 {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(0.95rem, 1.05vw, 1.15rem);
+    font-weight: 700;
+    text-transform: lowercase;
+}
+
+h4 {
+    font-family: "Special Gothic", sans-serif;
     font-size: clamp(1.8rem, 2.37vw, 3.21rem);
     font-weight: 400;
     font-style: normal;
@@ -125,19 +140,12 @@ h2 {
     letter-spacing: 3px;
 }
 
-h3 {
+h5 {
     font-family: "Special Gothic", sans-serif;
     font-size: clamp(1.2rem, 1.33vw, 1.45rem);
     font-weight: 700;
     text-transform: lowercase;
     letter-spacing: 3px;
-}
-
-h4 {
-    font-family: "Space Grotesk", sans-serif;
-    font-size: clamp(0.95rem, 1.05vw, 1.15rem);
-    font-weight: 700;
-    text-transform: lowercase;
 }
 
 p {
@@ -256,10 +264,15 @@ p {
         }
 
         .Header-aLeft {
+            padding: 0;
             text-shadow: none;
             text-decoration: underline;
             text-decoration-thickness: 1px;
             text-underline-offset: 1.25rem;
+        }
+
+        .Header-aLeft:hover {
+            text-decoration-color: var(--burdeos);
         }
 
         .Header-hamburger {
@@ -269,19 +282,19 @@ p {
 
     @media (max-width:600px) {
         .Header-img {
-            min-width:20rem;
+            min-width: 20rem;
         }
     }
 
     @media (max-width:520px) {
         .Header-img {
-            min-width:15rem;
+            min-width: 15rem;
         }
     }
 
     @media (max-width:430px) {
         .Header-img {
-            min-width:12.5rem;
+            min-width: 12.5rem;
         }
     }
 
@@ -293,12 +306,24 @@ p {
 
 .Header-hamburgerIcon--open {
     display: block;
-    width: 25px
+    width: 25px;
+    padding: 1rem 0;
+    transition: transform .5s ease;
+}
+
+.Header-hamburgerIcon--open:hover {
+    transform: translateY(-0.3rem);
 }
 
 .Header-hamburgerIcon--close {
     display: none;
     width: 25px;
+    padding: 1rem 0;
+    transition: transform .5s ease;
+}
+
+.Header-hamburgerIcon--close:hover {
+    transform: translateY(-0.3rem);
 }
 
 .Header-hamburger.isOpen .Header-hamburgerIcon--open {
@@ -315,10 +340,21 @@ p {
     justify-content: start;
     align-items: center;
     gap: 3.125rem;
+}
 
-    .Header-aLeft-bold {
-        font-weight: 700;
-    }
+.Header-aLeft {
+    padding: 1rem 0;
+    text-decoration: underline;
+    text-decoration-color: transparent;
+    text-decoration-thickness: 0.03rem;
+    text-underline-offset: 0.3rem;
+    transition: all .5s ease;
+}
+
+.Header-aLeft:hover {
+    font-weight: 700;
+    text-decoration-color: var(--burdeos);
+    transform: translateY(-0.3rem);
 }
 
 .Header-aLeft--bold {
@@ -336,7 +372,13 @@ p {
 .Header-aRightImg {
     width: 33px;
     min-width: 33px;
+    transition: transform .5s ease;
 }
+
+.Header-aRightImg:hover {
+    transform: translateY(-0.3rem);
+}
+
 
 
 /* CABECERA PRODUCTO */
@@ -372,21 +414,42 @@ p {
 
     .Button {
         width: 100%;
+        border-top: var(--borderSubtle);
 
         display: flex;
         flex-flow: row nowrap;
         justify-content: start;
         align-items: center;
-        padding: 0 2.5rem;
-        gap: 1.25rem;
 
-        border-top: var(--borderSubtle);
-    }
+        .Button-back {
+            width: auto;
+            min-height: 2.5rem;
 
-    .Button-symbol {
-        width: 0.625rem;
-        height: 0.625rem;
-        rotate: 180deg;
+            display: flex;
+            flex-flow: row nowrap;
+            justify-content: start;
+            align-items: center;
+            margin: 0 2.5rem;
+            gap: 1.25rem;
+
+            text-decoration: underline;
+            text-decoration-color: transparent;
+            text-decoration-thickness: 0.03rem;
+            text-underline-offset: 0.3rem;
+            transition: all .5s ease;
+
+            .Button-symbol {
+                width: 0.625rem;
+                height: 0.625rem;
+                rotate: 180deg;
+            }
+        }
+
+        .Button-back:hover {
+            font-weight: 700;
+            text-decoration-color: var(--burdeos);
+            transform: translateY(-0.3rem);
+        }
     }
 
     @media (max-width: 810px) {
@@ -482,49 +545,84 @@ p {
         align-items: center;
 
         margin-top: 1.875rem;
+
     }
 
     .Color {
+        position: relative;
         width: 2.5rem;
         min-height: 1.25rem;
+        overflow: hidden;
+    }
+
+    .Color:hover .Line {
+        opacity: 0.5;
+    }
+
+    .Color--white {
+        background-color: var(--white);
     }
 
     .Color--whiteMist {
         background-color: var(--whiteMist);
     }
 
-    .Color--greySlate {
-        background-color: var(--greySlate);
+    .Color--ochreGolden {
+        background-color: var(--ochreGolden);
     }
 
     .Color--burdeos {
         background-color: var(--burdeos);
     }
 
-    .Color--selected {
-        position: relative;
-        width: 2.5rem;
-        height: auto;
-        background: var(--whiteMist);
-        overflow: hidden;
+    .Color--creamAlmond {
+        background-color: var(--creamAlmond);
+    }
 
-        .Line {
-            position: absolute;
-            width: 100%;
-            height: 0.5px;
-            background: var(--burdeos);
-            top: 50%;
-            left: 0;
-        }
+    .Color--greenMoss {
+        background-color: var(--greenMoss);
+    }
 
-        .Line--1 {
-            transform: rotate(29deg) scale(1.4);
-        }
+    .Color--greySlate {
+        background-color: var(--greySlate);
+    }
 
-        .Line--2 {
-            transform: rotate(-29deg) scale(1.4);
+    .Color--blackCharcoal {
+        background-color: var(--blackCharcoal);
+    }
 
-        }
+    .Line {
+        position: absolute;
+        width: 100%;
+        height: 0.5px;
+        top: 50%;
+        left: 0;
+        opacity: 0;
+        transition: opacity .5s ease;
+    }
+
+    .Line--Dark1 {
+        transform: rotate(29deg) scale(1.4);
+        background: var(--burdeos);
+    }
+
+    .Line--Dark2 {
+        transform: rotate(-29deg) scale(1.4);
+        background: var(--burdeos);
+    }
+
+    .Line--Bright1 {
+        transform: rotate(29deg) scale(1.4);
+        background: var(--greenMint);
+    }
+
+    .Line--Bright2 {
+        transform: rotate(-29deg) scale(1.4);
+        background: var(--greenMint);
+    }
+
+    .Color.isActive .Line{
+        opacity: 1;
     }
 
     .ColorName {
@@ -563,6 +661,13 @@ p {
 
         margin: 2.5rem;
         gap: 1.25rem;
+
+        transition: all .5s ease;
+    }
+
+    .FeaturedSection-downloadButton:hover {
+        font-weight: 700;
+        transform: translateY(-0.3rem);
     }
 
     .DownloadButton-img {
@@ -575,6 +680,7 @@ p {
         text-transform: lowercase;
         text-decoration: underline 1px;
         text-underline-offset: 2px;
+
     }
 
     .FeaturedSection-purchase {
@@ -610,10 +716,7 @@ p {
     }
 
     .Price {
-        font-family: "Special Gothic", sans-serif;
-        /* Si quieres que coincida con tus títulos */
         font-size: clamp(1.6rem, 2.11vw, 3.01rem);
-        /* Tamaño adaptable, o pon 28px / 2rem */
         font-weight: 300;
         letter-spacing: 3px;
     }
@@ -659,6 +762,11 @@ p {
     .Button-cart {
         width: auto;
         min-height: 2.5rem;
+        text-decoration: underline;
+        text-decoration-color: transparent;
+        text-decoration-thickness: 0.03rem;
+        text-underline-offset: 0.3rem;
+        transition: all .5s ease;
 
         display: flex;
         flex-flow: row nowrap;
@@ -672,7 +780,15 @@ p {
             height: 0.625rem;
         }
     }
+
+    .Button-cart:hover {
+        font-weight: 700;
+        text-decoration-color: var(--burdeos);
+        transform: translateY(-0.3rem);
+    }
 }
+
+
 
 /* PRODUCTOS RELACIONADOS*/
 
@@ -692,7 +808,7 @@ p {
     grid-column: 1/-1;
 }
 
-.RelatedSection-h2 {
+.RelatedSection-h4 {
     width: 100%;
     font-size: clamp(1.2rem, 1.33vw, 1.45rem);
     letter-spacing: 5px;
@@ -707,24 +823,45 @@ p {
         border-right: var(--borderSubtle);
     }
 
+    > *:nth-child(3n) {
+    border-right: 1px solid transparent;
+}
+
     .Product-article {
         border-top: var(--borderSubtle);
 
         display: grid;
-        grid-template-rows: 4fr 1fr;
+        grid-template-rows: auto 1fr;
+    }
+
+    .Product-imgWrapper {
+        overflow: hidden;
+        aspect-ratio: 1 / 1;
     }
 
     .Product-a {
         width: 100%;
-        height: 100%;
+        min-height: 100%;
         position: relative;
     }
 
     .Product-img {
         width: 100%;
-        min-height: 100%;
-        background-color: var(--white);
         object-fit: cover;
+        position: absolute;
+        opacity: 0;
+        pointer-events: none;
+        transform-origin: bottom center;
+        transition: transform .5s ease;
+    }
+
+    .Product-img:hover {
+        transform: scale(1.1);
+    }
+
+    .Product-img.isVisible {
+        opacity: 1;
+        pointer-events: auto;
     }
 
     .Product-colors {
@@ -787,8 +924,22 @@ p {
         margin: 1.25rem 0.3125rem 1.25rem 2.5rem;
     }
 
-    .Product-descriptionP {
+    .Product-descriptionH5 {
+        text-decoration: underline;
+        text-decoration-color: transparent;
+        text-decoration-thickness: 0.03rem;
+        text-underline-offset: 0.3rem;
+        transition: all .5s ease;
+    }
+
+    .Product-descriptionH5:hover {
+        text-decoration-color: var(--burdeos);
+        transform: translateY(-0.3rem);
+    }
+
+    .Product-descriptionSpan {
         font-weight: 200;
+        text-transform: lowercase;
         letter-spacing: 1px;
     }
 
@@ -816,11 +967,11 @@ p {
             aspect-ratio: 1 / 1;
         }
 
-        .Product-descriptionH3 {
+        .Product-descriptionH5 {
             font-size: 0.9rem;
         }
 
-        .Product-descriptionP {
+        .Product-descriptionSpan {
             font-size: 0.9rem;
         }
 
@@ -835,7 +986,7 @@ p {
 
     @media (max-width: 790px) {
 
-        .Product-descriptionP {
+        .Product-descriptionSpan {
             display: none;
         }
     }
@@ -914,8 +1065,12 @@ p {
     }
 
     .Socials-img {
-
         height: 2.5rem;
+        transition: transform .5s ease;
+    }
+
+    .Socials-img:hover {
+        transform: translateY(-0.3rem)
     }
 
     .Footer-contactLegals {
@@ -925,8 +1080,6 @@ p {
         flex: row nowrap;
         justify-content: start;
         align-items: end;
-
-
     }
 
     .ContactLegals-ul {
@@ -945,6 +1098,20 @@ p {
         text-transform: lowercase;
     }
 
+    .ContactLegals-a {
+        text-decoration: underline;
+        text-decoration-color: transparent;
+        text-decoration-thickness: 0.03rem;
+        text-underline-offset: 0.3rem;
+        transition: all .5s ease;
+    }
+
+    .ContactLegals-a:hover {
+        font-weight: 700;
+        text-decoration-color: var(--burdeos);
+        transform: translateY(-0.3rem);
+    }
+
     .ContactLegals-form {
         display: flex;
         flex-flow: row nowrap;
@@ -952,6 +1119,11 @@ p {
         align-items: center;
 
         gap: 0.625rem;
+
+        label {
+            pointer-events: none;
+            cursor: default;
+        }
 
         input {
             width: 9.375rem;
@@ -963,7 +1135,20 @@ p {
         }
 
         button {
-            color: var(--greenSage);
+            color: var(--burdeos);
+            letter-spacing: 3px;
+            padding: 0.13rem;
+            text-decoration: underline;
+            text-decoration-color: transparent;
+            text-decoration-thickness: 0.03rem;
+            text-underline-offset: 0.3rem;
+            transition: all .5s ease;
+        }
+
+        button:hover {
+            font-weight: 700;
+            text-decoration-color: var(--burdeos);
+            transform: translateY(-0.3rem);
         }
     }
 

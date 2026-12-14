@@ -7,20 +7,34 @@
     <title>Artículo Duna - AttikStudio</title>
     <meta name="description"
         content="Descubre Duna, una pieza de mobiliario que combina líneas contemporáneas, equilibrio visual y sensibilidad en cada detalle.">
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://metatags.io/" />
+    <meta property="og:title" content="Artículo Duna  |  AttikStudio" />
+    <meta property="og:description"
+        content="Descubre Duna, una pieza de mobiliario que combina líneas contemporáneas, equilibrio visual y sensibilidad en cada detalle." />
+    <meta property="og:image" content="https://metatags.io/images/meta-tags.png" />
+
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://metatags.io/" />
+    <meta property="twitter:title" content="Artículo Duna  |  AttikStudio" />
+    <meta property="twitter:description"
+        content="Descubre Duna, una pieza de mobiliario que combina líneas contemporáneas, equilibrio visual y sensibilidad en cada detalle." />
+    <meta property="twitter:image" content="https://metatags.io/images/meta-tags.png" />
+
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-    <link rel="stylesheet" href="css/duna.css">
-    <script src="js/duna.js" defer></script>
+    <link rel="stylesheet" href="css/producto.css">
+    <script src="js/producto.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Special+Gothic:wght@400..700&display=swap"
         rel="stylesheet">
-
 </head>
 
 <body>
 
-     <!-- CABECERA -->
+    <!-- CABECERA -->
 
     <header class="Header">
         <a href="index.html" class="Header-a">
@@ -70,10 +84,12 @@
             </div>
             <div class="ProductHeader-textWrapper">
                 <h1 class="ProductHeader-h1">Duna</h1>
-                <a href="tienda.html" class="Button">
-                    <img src="assets/arrow.svg" alt="Flecha" loading="lazy" class="Button-symbol">
-                    <span class="Button-text">Volver a la tienda</span>
-                </a>
+                <div class="Button">
+                    <a href="tienda.html" class="Button-back">
+                        <img src="assets/arrow.svg" alt="" class="Button-symbol">
+                        <span class="Button-text">Volver a tienda</span>
+                    </a>
+                </div>
             </div>
         </div>
 
@@ -81,20 +97,20 @@
 
         <section class="FeaturedSection">
             <div class="FeaturedSection-imgWrapper">
-                <img src="assets/duna.jpg" alt="Duna imagen principal" loading="lazy" class="FeaturedSection-img">
+                <img src="assets/duna-ocre-dorado-frontal.jpg" alt="Duna imagen principal" loading="lazy" class="FeaturedSection-img">
                 <div class="FeaturedSection-imgSmallWrapper">
-                    <img src="assets/duna.jpg" alt="Duna imagen principal" loading="lazy"
+                    <img src="assets/duna-ocre-dorado-frontal.jpg" alt="Duna imagen principal" loading="lazy"
                         class="FeaturedSection-imgSmall">
-                    <img src="assets/duna-02.jpg" alt="Duna imagen lateral " loading="lazy"
+                    <img src="assets/duna-ocre-dorado-lateral.jpg" alt="Duna imagen lateral " loading="lazy"
                         class="FeaturedSection-imgSmall">
-                    <img src="assets/duna-03.jpg" alt="Duna imagen respaldo" loading="lazy"
+                    <img src="assets/duna-ocre-dorado-trasera.jpg" alt="Duna imagen respaldo" loading="lazy"
                         class="FeaturedSection-imgSmall">
-                    <img src="assets/duna-04.jpg" alt="Duna imagen detalle" loading="lazy"
+                    <img src="assets/duna-ocre-dorado-detalle.jpg" alt="Duna imagen detalle" loading="lazy"
                         class="FeaturedSection-imgSmall">
                 </div>
             </div>
             <div class="FeaturedSection-textWrapper">
-                <h3 class="FeaturedSection-mainTitle">Confort con carácter</h3>
+                <h2 class="FeaturedSection-mainTitle">Confort con carácter</h2>
                 <p class="FeaturedSection-description">la silla duna combina elegancia y confort en un diseño
                     contemporáneo de líneas suaves. su tapizado de textura cálida aporta personalidad y una agradable
                     sensación de bienestar. la estructura de acero cromado crea un contraste sofisticado y garantiza
@@ -103,16 +119,22 @@
                 </p>
                 <div class="FeaturedSection-colors">
                     <div class="ColorWrapper">
-                        <div class="Color Color--white"></div>
-                        <div class="Color Color--ochreGolden Color--selected">
-                            <span class="Line Line--1"></span>
-                            <span class="Line Line--2"></span>
+                        <div class="Color Color--white" data-name="Blanco">
+                            <span class="Line Line--Dark1"></span>
+                            <span class="Line Line--Dark2"></span>
                         </div>
-                        <div class="Color Color--burdeos"></div>
+                        <div class="Color Color--ochreGolden isActive" data-name="Mostaza">
+                            <span class="Line Line--Dark1"></span>
+                            <span class="Line Line--Dark2"></span>
+                        </div>
+                        <div class="Color Color--burdeos" data-name="Burdeos">
+                            <span class="Line Line--Bright1"></span>
+                            <span class="Line Line--Bright2"></span>
+                        </div>
                     </div>
                     <span class="ColorName">Mostaza</span>
                 </div>
-                <h4 class="FeaturedSection-secondaryTitle">Especificaciones técnicas</h4>
+                <h3 class="FeaturedSection-secondaryTitle">Especificaciones técnicas</h3>
                 <p class="FeaturedSection-secondaryContent">estructura de acero cromado. asiento y respaldo
                     acolchados
                     con tapizado texturizado de alta calidad.</p>
@@ -144,53 +166,64 @@
 
         <div class="RelatedSection">
             <div class="RelatedSection-title">
-                <h2 class="RelatedSection-h2">Piezas que inspiran</h2>
+                <h4 class="RelatedSection-h4">Piezas que inspiran</h4>
             </div>
             <div class="RelatedSection-productWrapper">
                 <article class="Product-article">
                     <div class="Product-imgWrapper">
                         <a href="vela.html" class="Product-a">
-                            <img src="assets/vela.jpg" alt="Sillón Cromado Vela" loading="lazy" class="Product-img">
+                            <img src="assets/vela-verde-musgo-frontal.jpg" alt="Sillón Cromado Vela" loading="lazy"
+                                class="Product-img isVisible">
+                            <img src="assets/vela-blanco-frontal.jpg" alt="Sillón Cromado Vela" loading="lazy"
+                                class="Product-img">
+                            <img src="assets/vela-bordeos-frontal.jpg" alt="Sillón Cromado Vela" loading="lazy"
+                                class="Product-img">
                             <div class="Product-colors">
-                                <div class="Product-color Product-color--white"></div>
                                 <div class="Product-color Product-color--greenMoss"></div>
+                                <div class="Product-color Product-color--white"></div>
                                 <div class="Product-color Product-color--burdeos"></div>
                             </div>
                         </a>
                     </div>
                     <div class="Product-info">
-                        <a href="vela.html" class="Product-infoA">
-                            <div class="Product-description">
-                                <h3 class="Product-descriptionH3">Vela</h3>
-                                <p class="Product-descriptionP">Sillón cromado</p>
-                            </div>
-                        </a>
+                        <div class="Product-description">
+                            <a href="vela.html" class="Product-descriptionA">
+                                <h5 class="Product-descriptionH5">Vela</h5>
+                            </a>
+                            <span class="Product-descriptionSpan">Sillón cromado</span>
+                        </div>
                         <span class="Product-span">790 €</span>
                     </div>
                 </article>
                 <article class="Product-article">
                     <div class="Product-imgWrapper">
                         <a href="riva.html" class="Product-a">
-                            <img src="assets/riva.jpg" alt="Silla de Ratán Riva" loading="lazy" class="Product-img">
+                            <img src="assets/riva-crema-almendra-frontal.jpg" alt="Silla de Ratán Riva" loading="lazy"
+                                class="Product-img isVisible">
                             <div class="Product-colors">
                                 <div class="Product-color Product-color--creamAlmond"></div>
                             </div>
                         </a>
                     </div>
                     <div class="Product-info">
-                        <a href="riva.html" class="Product-infoA">
-                            <div class="Product-description">
-                                <h3 class="Product-descriptionH3">Riva</h3>
-                                <p class="Product-descriptionP">Silla de ratán</p>
-                            </div>
-                        </a>
+                        <div class="Product-description">
+                            <a href="riva.html" class="Product-descriptionA">
+                                <h5 class="Product-descriptionH5">Riva</h5>
+                            </a>
+                            <span class="Product-descriptionSpan">Silla de ratán</span>
+                        </div>
                         <span class="Product-span">650 €</span>
                     </div>
                 </article>
                 <article class="Product-article">
                     <div class="Product-imgWrapper">
                         <a href="nara.html" class="Product-a">
-                            <img src="assets/nara.jpg" alt="Sillón Tapizado Nara" loading="lazy" class="Product-img">
+                            <img src="assets/nara-blanco-niebla-frontal.jpg" alt="Sillón Tapizado Nara" loading="lazy"
+                                class="Product-img isVisible">
+                                <img src="assets/nara-bordeos-frontal.jpg" alt="Sillón Tapizado Nara" loading="lazy"
+                                class="Product-img">
+                                <img src="assets/nara-negro-carbon-frontal.jpg" alt="Sillón Tapizado Nara" loading="lazy"
+                                class="Product-img">
                             <div class="Product-colors">
                                 <div class="Product-color Product-color--whiteMist"></div>
                                 <div class="Product-color Product-color--burdeos"></div>
@@ -199,12 +232,12 @@
                         </a>
                     </div>
                     <div class="Product-info">
-                        <a href="nara.html" class="Product-infoA">
-                            <div class="Product-description">
-                                <h3 class="Product-descriptionH3">Nara</h3>
-                                <p class="Product-descriptionP">Sillón tapizado</p>
-                            </div>
-                        </a>
+                        <div class="Product-description">
+                            <a href="nara.html" class="Product-descriptionA">
+                                <h5 class="Product-descriptionH5">Nara</h5>
+                            </a>
+                            <span class="Product-descriptionSpan">Sillón tapizado</span>
+                        </div>
                         <span class="Product-span">695 €</span>
                     </div>
                 </article>
@@ -252,8 +285,7 @@
                 <li class="ContactLegals-li">
                     <form id="newsletterForm" class="ContactLegals-form">
                         <label for="newsletterEmail">Newsletter</label>
-                        <input type="email" id="newsletterEmail" name="email" placeholder="introduce tu email"
-                            required>
+                        <input type="email" id="newsletterEmail" name="email" placeholder="introduce tu email" required>
                         <button type="submit">enviar</button>
                     </form>
                 </li>

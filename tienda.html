@@ -7,6 +7,21 @@
     <title>Mobiliario de diseño - AttikStudio</title>
     <meta name="description"
         content="Explora nuestra colección de mobiliario de diseño contemporáneo, donde materiales, formas y funcionalidad dan vida a piezas con identidad propia.">
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://metatags.io/" />
+    <meta property="og:title" content="Mobiliario de diseño  |  AttikStudio" />
+    <meta property="og:description"
+        content="Explora nuestra colección de mobiliario de diseño contemporáneo, donde materiales, formas y funcionalidad dan vida a piezas con identidad propia." />
+    <meta property="og:image" content="https://metatags.io/images/meta-tags.png" />
+
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://metatags.io/" />
+    <meta property="twitter:title" content="Mobiliario de diseño  |  AttikStudio" />
+    <meta property="twitter:description"
+        content="Explora nuestra colección de mobiliario de diseño contemporáneo, donde materiales, formas y funcionalidad dan vida a piezas con identidad propia." />
+    <meta property="twitter:image" content="https://metatags.io/images/meta-tags.png" />
+
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
     <link rel="stylesheet" href="css/tienda.css">
     <script src="js/tienda.js" defer></script>
@@ -72,7 +87,7 @@
                 <h1 class="ShopHeader-h1">Nuestras piezas</h1>
                 <div class="ShopHeader-filter">
                     <span class="ShopHeader-filterSpan">Filtro aplicado: sillas</span>
-                    <button class="ShopHeader-filterButton">
+                    <button class="ShopHeader-filterButton" aria-expanded="false" aria-controls="filterMenu">
                         <img src="assets/arrow.svg" alt="Flecha" loading="lazy" class="ShopHeader-buttonSymbol">
                         <span class="ShopHeader-buttonText">Filtro</span>
                     </button>
@@ -81,20 +96,16 @@
                             <button class="ShopHeader-filterOption" data-filter="all">todos</button>
                         </li>
                         <li class="ShopHeader-filterLi">
-                            <button class="ShopHeader-filterOption"
-                                data-filter="chairs">sillas</button>
+                            <button class="ShopHeader-filterOption" data-filter="chairs">sillas</button>
                         </li>
                         <li class="ShopHeader-filterLi">
-                            <button class="ShopHeader-filterOption"
-                                data-filter="tables">mesas</button>
+                            <button class="ShopHeader-filterOption" data-filter="tables">mesas</button>
                         </li>
                         <li class="ShopHeader-filterLi">
-                            <button class="ShopHeader-filterOption"
-                                data-filter="sofas">sofas</button>
+                            <button class="ShopHeader-filterOption" data-filter="sofas">sofas</button>
                         </li>
                         <li class="ShopHeader-filterLi">
-                            <button class="ShopHeader-filterOption"
-                                data-filter="objects">objetos</button>
+                            <button class="ShopHeader-filterOption" data-filter="objects">objetos</button>
                         </li>
                     </ul>
                 </div>
@@ -106,12 +117,17 @@
         <div class="Products">
             <div class="Products-wrapper">
 
-                <!-- PORODUCTO 1 NARA -->
+                <!-- PRODUCTO 1 NARA -->
 
                 <article class="Products-article" data-category="chairs">
                     <div class="Products-imgWrapper">
                         <a href="nara.html" class="Products-a">
-                            <img src="assets/nara.jpg" alt="Sillón Tapizado Nara" loading="lazy" class="Products-img">
+                            <img src="assets/nara-blanco-niebla-frontal.jpg" alt="Sillón Tapizado Nara" loading="lazy"
+                                class="Products-img isVisible">
+                            <img src="assets/nara-bordeos-frontal.jpg" alt="Sillón Tapizado Nara" loading="lazy"
+                                class="Products-img">
+                            <img src="assets/nara-negro-carbon-frontal.jpg" alt="Sillón Tapizado Nara" loading="lazy"
+                                class="Products-img">
                             <div class="Products-colors">
                                 <div class="Products-color Product-color--whiteMist"></div>
                                 <div class="Products-color Product-color--burdeos"></div>
@@ -120,42 +136,56 @@
                         </a>
                     </div>
                     <div class="Products-info">
-                        <a href="nara.html" class="Products-description">
-                            <h2 class="Products-descriptionH2">Nara</h2>
-                            <p class="Products-descriptionP">Sillón tapizado</p>
-                        </a>
+                        <div class="Products-description">
+                            <a href="nara.html" class="Products-descriptionA">
+                                <h2 class="Products-descriptionH2">Nara</h2>
+                            </a>
+                            <span class="Products-descriptionSpan">Sillón tapizado</span>
+                        </div>
                         <span class="Products-span">695 €</span>
                     </div>
                 </article>
 
-                <!-- PORODUCTO 2 VELA -->
+                <!-- PRODUCTO 2 VELA -->
 
                 <article class="Products-article" data-category="chairs">
                     <div class="Products-imgWrapper">
                         <a href="vela.html" class="Products-a">
-                            <img src="assets/vela.jpg" alt="Sillón Cromado Vela" loading="lazy" class="Products-img">
+                            <img src="assets/vela-verde-musgo-frontal.jpg" alt="Sillón Cromado Vela" loading="lazy"
+                                class="Products-img isVisible">
+                            <img src="assets/vela-blanco-frontal.jpg" alt="Sillón Cromado Vela" loading="lazy"
+                                class="Products-img">
+                            <img src="assets/vela-bordeos-frontal.jpg" alt="Sillón Cromado Vela" loading="lazy"
+                                class="Products-img">
                             <div class="Products-colors">
-                                <div class="Products-color Product-color--white"></div>
                                 <div class="Products-color Product-color--greenMoss"></div>
+                                <div class="Products-color Product-color--white"></div>
                                 <div class="Products-color Product-color--burdeos"></div>
                             </div>
                         </a>
                     </div>
                     <div class="Products-info">
-                        <a href="vela.html" class="Products-description">
-                            <h2 class="Products-descriptionH2">Vela</h2>
-                            <p class="Products-descriptionP">Sillón cromado</p>
-                        </a>
+                        <div class="Products-description">
+                            <a href="vela.html" class="Products-descriptionA">
+                                <h2 class="Products-descriptionH2">Vela</h2>
+                            </a>
+                            <span class="Products-descriptionSpan">Sillón cromado</span>
+                        </div>
                         <span class="Products-span">790 €</span>
                     </div>
                 </article>
 
-                <!-- PORODUCTO 3 MILO -->
+                <!-- PRODUCTO 3 MILO -->
 
                 <article class="Products-article" data-category="chairs">
                     <div class="Products-imgWrapper">
                         <a href="milo.html" class="Products-a">
-                            <img src="assets/milo.jpg" alt="Silla Bouclé Milo" loading="lazy" class="Products-img">
+                            <img src="assets/milo-blanco-niebla-frontal.jpg" alt="Silla Bouclé Milo" loading="lazy"
+                                class="Products-img isVisible">
+                            <img src="assets/milo-gris-pizarra-frontal.jpg" alt="Silla Bouclé Milo" loading="lazy"
+                                class="Products-img">
+                            <img src="assets/milo-bordeos-frontal.jpg" alt="Silla Bouclé Milo" loading="lazy"
+                                class="Products-img">
                             <div class="Products-colors">
                                 <div class="Products-color Product-color--whiteMist"></div>
                                 <div class="Products-color Product-color--greySlate"></div>
@@ -164,20 +194,25 @@
                         </a>
                     </div>
                     <div class="Products-info">
-                        <a href="milo.html" class="Products-description">
-                            <h2 class="Products-descriptionH2">Milo</h2>
-                            <p class="Products-descriptionP">Silla bouclé</p>
-                        </a>
+                        <div class="Products-description">
+                            <a href="milo.html" class="Products-descriptionA">
+                                <h2 class="Products-descriptionH2">Milo</h2>
+                            </a>
+                            <span class="Products-descriptionSpan">Silla bouclé</span>
+                        </div>
                         <span class="Products-span">620 €</span>
                     </div>
                 </article>
 
-                <!-- PORODUCTO 4 LINA -->
+                <!-- PRODUCTO 4 LINA -->
 
                 <article class="Products-article" data-category="chairs">
                     <div class="Products-imgWrapper">
                         <a href="lina.html" class="Products-a">
-                            <img src="assets/lina.jpg" alt="Silla Lacada Lina" loading="lazy" class="Products-img">
+                            <img src="assets/lina-crema-almendra-frontal.jpg" alt="Silla Lacada Lina" loading="lazy"
+                                class="Products-img isVisible">
+                            <img src="assets/lina-bordeos-frontal.jpg" alt="Silla Lacada Lina" loading="lazy"
+                                class="Products-img">
                             <div class="Products-colors">
                                 <div class="Products-color Product-color--creamAlmond"></div>
                                 <div class="Products-color Product-color--burdeos"></div>
@@ -185,20 +220,27 @@
                         </a>
                     </div>
                     <div class="Products-info">
-                        <a href="lina.html" class="Products-description">
-                            <h2 class="Products-descriptionH2">Lina</h2>
-                            <p class="Products-descriptionP">Silla lacada</p>
-                        </a>
+                        <div class="Products-description">
+                            <a href="lina.html" class="Products-descriptionA">
+                                <h2 class="Products-descriptionH2">Lina</h2>
+                            </a>
+                            <span class="Products-descriptionSpan">Silla lacada</span>
+                        </div>
                         <span class="Products-span">495 €</span>
                     </div>
                 </article>
 
-                <!-- PORODUCTO 5 BRUNA -->
+                <!-- PRODUCTO 5 BRUNA -->
 
                 <article class="Products-article" data-category="chairs">
                     <div class="Products-imgWrapper">
                         <a href="bruna.html" class="Products-a">
-                            <img src="assets/bruna.jpg" alt="Silla Tapizada Bruna" loading="lazy" class="Products-img">
+                            <img src="assets/bruna-blanco-niebla-frontal.jpg" alt="Silla Tapizada Bruna" loading="lazy"
+                                class="Products-img isVisible">
+                            <img src="assets/bruna-gris-pizarra-frontal.jpg" alt="Silla Tapizada Bruna" loading="lazy"
+                                class="Products-img">
+                            <img src="assets/bruna-verde-musgo-frontal.jpg" alt="Silla Tapizada Bruna" loading="lazy"
+                                class="Products-img">
                             <div class="Products-colors">
                                 <div class="Products-color Product-color--whiteMist"></div>
                                 <div class="Products-color Product-color--greySlate"></div>
@@ -207,41 +249,50 @@
                         </a>
                     </div>
                     <div class="Products-info">
-                        <a href="bruna.html" class="Products-description">
-                            <h2 class="Products-descriptionH2">Bruna</h2>
-                            <p class="Products-descriptionP">Silla tapizada</p>
-                        </a>
+                        <div class="Products-description">
+                            <a href="bruna.html" class="Products-descriptionA">
+                                <h2 class="Products-descriptionH2">Bruna</h2>
+                            </a>
+                            <span class="Products-descriptionSpan">Silla tapizada</span>
+                        </div>
                         <span class="Products-span">590 €</span>
                     </div>
                 </article>
 
-                <!-- PORODUCTO 6 SIENA -->
+                <!-- PRODUCTO 6 SIENA -->
 
                 <article class="Products-article" data-category="chairs">
                     <div class="Products-imgWrapper">
                         <a href="siena.html" class="Products-a">
-                            <img src="assets/siena.jpg" alt="Sillón de Cuerda Siena" loading="lazy"
-                                class="Products-img">
+                            <img src="assets/siena-crema-almendra-frontal.jpg" alt="Sillón de Cuerda Siena"
+                                loading="lazy" class="Products-img isVisible">
                             <div class="Products-colors">
                                 <div class="Products-color Product-color--creamAlmond"></div>
                             </div>
                         </a>
                     </div>
                     <div class="Products-info">
-                        <a href="siena.html" class="Products-description">
-                            <h2 class="Products-descriptionH2">Siena</h2>
-                            <p class="Products-descriptionP">Sillón de cuerda</p>
-                        </a>
+                        <div class="Products-description">
+                            <a href="siena.html" class="Products-descriptionA">
+                                <h2 class="Products-descriptionH2">Siena</h2>
+                            </a>
+                            <span class="Products-descriptionSpan">Sillón de cuerda</span>
+                        </div>
                         <span class="Products-span">745 €</span>
                     </div>
                 </article>
 
-                <!-- PORODUCTO 7 ARCO -->
+                <!-- PRODUCTO 7 ARCO -->
 
                 <article class="Products-article" data-category="chairs">
                     <div class="Products-imgWrapper">
                         <a href="arco.html" class="Products-a">
-                            <img src="assets/arco.jpg" alt="Sillón de Piel Arco" loading="lazy" class="Products-img">
+                            <img src="assets/arco-crema-almendra-frontal.jpg" alt="Sillón de Piel Arco" loading="lazy"
+                                class="Products-img isVisible">
+                            <img src="assets/arco-verde-musgo-frontal.jpg" alt="Sillón de Piel Arco" loading="lazy"
+                                class="Products-img">
+                            <img src="assets/arco-bordeos-frontal.jpg" alt="Sillón de Piel Arco" loading="lazy"
+                                class="Products-img">
                             <div class="Products-colors">
                                 <div class="Products-color Product-color--creamAlmond"></div>
                                 <div class="Products-color Product-color--greenMoss"></div>
@@ -250,54 +301,65 @@
                         </a>
                     </div>
                     <div class="Products-info">
-                        <a href="arco.html" class="Products-description">
-                            <h2 class="Products-descriptionH2">Arco</h2>
-                            <p class="Products-descriptionP">Sillón de piel</p>
-                        </a>
+                        <div class="Products-description">
+                            <a href="arco.html" class="Products-descriptionA">
+                                <h2 class="Products-descriptionH2">Arco</h2>
+                            </a>
+                            <span class="Products-descriptionSpan">Sillón de piel</span>
+                        </div>
                         <span class="Products-span">890 €</span>
                     </div>
                 </article>
 
-                <!-- PORODUCTO 8 RIVA -->
+                <!-- PRODUCTO 8 RIVA -->
 
                 <article class="Products-article" data-category="chairs">
                     <div class="Products-imgWrapper">
                         <a href="riva.html" class="Products-a">
-                            <img src="assets/riva.jpg" alt="Silla de Ratán Riva" loading="lazy" class="Products-img">
+                            <img src="assets/riva-crema-almendra-frontal.jpg" alt="Silla de Ratán Riva" loading="lazy"
+                                class="Products-img isVisible">
                             <div class="Products-colors">
                                 <div class="Products-color Product-color--creamAlmond"></div>
                             </div>
                         </a>
                     </div>
                     <div class="Products-info">
-                        <a href="riva.html" class="Products-description">
-                            <h2 class="Products-descriptionH2">Riva</h2>
-                            <p class="Products-descriptionP">Silla de ratán</p>
-                        </a>
+                        <div class="Products-description">
+                            <a href="riva.html" class="Products-descriptionA">
+                                <h2 class="Products-descriptionH2">Riva</h2>
+                            </a>
+                            <span class="Products-descriptionSpan">Silla de ratán</span>
+                        </div>
                         <span class="Products-span">650 €</span>
                     </div>
                 </article>
 
-                <!-- PORODUCTO 9 DUNA -->
+                <!-- PRODUCTO 9 DUNA -->
 
                 <article class="Products-article" data-category="chairs">
                     <div class="Products-imgWrapper">
                         <a href="duna.html" class="Products-a">
-                            <img src="assets/duna.jpg" alt="Silla Tapizada Cromada Duna" loading="lazy"
+                            <img src="assets/duna-ocre-dorado-frontal.jpg" alt="Silla Tapizada Cromada Duna"
+                                loading="lazy" class="Products-img isVisible">
+                            <img src="assets/duna-blanco-frontal.jpg" alt="Silla Tapizada Cromada Duna" loading="lazy"
+                                class="Products-img">
+                            <img src="assets/duna-bordeos-frontal.jpg" alt="Silla Tapizada Cromada Duna" loading="lazy"
                                 class="Products-img">
                             <div class="Products-colors">
-                                <div class="Products-color Product-color--white"></div>
                                 <div class="Products-color Product-color--ochreGolden"></div>
+                                <div class="Products-color Product-color--white"></div>
                                 <div class="Products-color Product-color--burdeos"></div>
                             </div>
                         </a>
 
                     </div>
                     <div class="Products-info">
-                        <a href="duna.html" class="Products-description">
-                            <h2 class="Products-descriptionH2">Duna</h2>
-                            <p class="Products-descriptionP">Silla tapizada cromada</p>
-                        </a>
+                        <div class="Products-description">
+                            <a href="duna.html" class="Products-descriptionA">
+                                <h2 class="Products-descriptionH2">Duna</h2>
+                            </a>
+                            <span class="Products-descriptionSpan">Silla tapizada cromada</span>
+                        </div>
                         <span class="Products-span">720 €</span>
                     </div>
                 </article>
