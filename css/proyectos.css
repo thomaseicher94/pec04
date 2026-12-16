@@ -510,37 +510,111 @@ p {
 
     scroll-margin-top: 6.25rem;
 
-    .ProjectPresentation-imgWrapper {
+    .ProjectPresentation-sliderWrapper {
         width: 100%;
         border-right: var(--borderSubtle);
         border-top: var(--borderStrong);
         position: relative;
+        overflow: hidden;
     }
 
-    .ProjectPresentation-mainImg {
+    .ProjectPresentation-sliderWrapper--right {
+        border-left: var(--borderSubtle);
+        border-right: none;
+    }
+
+    .ProjectPresentation-sliderImg {
         width: 100%;
-        height: 100%;
+        min-height: 100%;
         object-fit: cover;
+        position: absolute;
+        opacity: 0;
+        scale: 1.3;
+        transition: all .5s ease;
     }
 
-    .ProjectPresentation-imgSmallWrapper {
-        display: flex;
-        flex-flow: row nowrap;
-        justify-content: end;
-        align-items: center;
-        gap: 1.25rem;
+    .ProjectPresentation-sliderImg.isVisible {
+        opacity: 1;
+        scale: 1.1;
+    }
 
+    .ProjectPresentation-sliderButton {
+        width: 4rem;
+        height: 3rem;
+        backdrop-filter: blur(20px);
+        background-color: rgb(from var(--greenMint) r g b / 60%);
+        box-shadow: 0 0 20px 5px rgb(from var(--darkForestGreen) r g b / 10%);
+        position: absolute;
+        top: calc(50% - 1rem);
+        transition: background-color .5s ease;
+    }
+
+    .ProjectPresentation-sliderButton--prev {
+        left: 0;
+        position: relative;
+    }
+
+    .ProjectPresentation-sliderButton--next {
+        right: 0;
+    }
+
+    .ProjectPresentation-sliderSymbol {
+        transition: scale .3s ease;
+    }
+
+    .ProjectPresentation-sliderSymbol--prev {
+        width: 0.7rem;
+        margin: auto;
+        margin-right: 1.7rem;
+        rotate: 180deg;
+    }
+
+    .ProjectPresentation-sliderSymbol--next {
+        width: 0.7rem;
+        margin: auto;
+        margin-left: 1.7rem;
+    }
+
+    .ProjectPresentation-sliderButton:hover {
+        background-color: rgb(from var(--greenMint) r g b / 100%);
+
+        .ProjectPresentation-sliderSymbol {
+            scale: 1.2;
+        }
+    }
+
+    .ProjectPresentation-sliderUl {
+        display: flex;
+        justify-content: center;
+        gap: 1rem;
+        padding: 1rem 0 0;
         position: absolute;
         bottom: 5%;
-        right: 0%;
+        left: 50%;
+        transform: translateX(-50%);
     }
 
-    .ProjectPresentation-imgSmall {
-        width: 3.125rem;
-        height: 3.125rem;
-        object-fit: cover;
+    .ProjectPresentation-sliderPoint {
+        width: 1.5rem;
+        height: 1.5rem;
+        color: var(--burdeos);
+        backdrop-filter: blur(20px);
         border: var(--borderSubtle);
+        background-color: rgb(from var(--greenMint) r g b / 40%);
+        transition: all .3s ease-in-out;
     }
+
+    .ProjectPresentation-sliderPoint:hover{
+        scale: 1.1;
+        background-color: rgb(from var(--greenMint) r g b / 80%);
+    }
+
+    .ProjectPresentation-sliderPoint.isActive {
+        background-color: var(--greenMint);
+        border: var(--borderSubtle);
+        scale: 1.1;
+    }
+
 
     .ProjectPresentation-textWrapper {
         border-top: var(--borderStrong);
@@ -584,7 +658,7 @@ p {
     display: grid;
     grid-template-columns: 1fr 2fr;
 
-    .ProjectPresentation-imgWrapper {
+    .ProjectPresentation-sliderWrapper {
         width: 100%;
         border-left: var(--borderSubtle);
         border-right: 0;
