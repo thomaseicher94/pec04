@@ -97,19 +97,37 @@
         <!-- PRODUCTO DESTACADO -->
 
         <section class="FeaturedSection">
-            <div class="FeaturedSection-imgWrapper">
-                <img src="assets/riva-crema-almendra-frontal.jpg" alt="Riva imagen principal" loading="lazy" class="FeaturedSection-img">
-                <div class="FeaturedSection-imgSmallWrapper">
-                    <img src="assets/riva-crema-almendra-frontal.jpg" alt="Riva imagen principal" loading="lazy"
-                        class="FeaturedSection-imgSmall">
-                    <img src="assets/riva-crema-almendra-lateral.jpg" alt="Riva imagen lateral " loading="lazy"
-                        class="FeaturedSection-imgSmall">
-                    <img src="assets/riva-crema-almendra-trasera.jpg" alt="Riva imagen respaldo" loading="lazy"
-                        class="FeaturedSection-imgSmall">
-                    <img src="assets/riva-crema-almendra-detalle.jpg" alt="Duna imagen detalle" loading="lazy"
-                        class="FeaturedSection-imgSmall">
-                </div>
+
+            <!-- CREMA ALMENDRA -->
+            <div class="FeaturedSection-sliderWrapper isVisible" data-color="crema-almendra">
+                <img src="assets/riva-crema-almendra-frontal.webp" alt="Riva imagen vista frontal" loading="lazy"
+                    class="FeaturedSection-sliderImg isVisible">
+                <img src="assets/riva-crema-almendra-lateral.webp" alt="Riva imagen vista lateral" loading="lazy"
+                    class="FeaturedSection-sliderImg">
+                <img src="assets/riva-crema-almendra-trasera.webp" alt="Riva imagen vista trasera" loading="lazy"
+                    class="FeaturedSection-sliderImg">
+                <img src="assets/riva-crema-almendra-detalle.webp" alt="Riva imagen vista detalle" loading="lazy"
+                    class="FeaturedSection-sliderImg">
+                <button class="FeaturedSection-sliderButton FeaturedSection-sliderButton--prev">
+                    <img src="assets/arrow.svg" alt="Flecha"
+                        class="FeaturedSection-sliderSymbol FeaturedSection-sliderSymbol--prev"></button>
+                </button>
+                <button class="FeaturedSection-sliderButton FeaturedSection-sliderButton--next">
+                    <img src="assets/arrow.svg" alt="Flecha"
+                        class="FeaturedSection-sliderSymbol FeaturedSection-sliderSymbol--next"></button>
+                </button>
+                <ul class="FeaturedSection-sliderUl">
+                    <li class="FeaturedSection-sliderLi"><button class="FeaturedSection-sliderPoint isActive"></button>
+                    </li>
+                    <li class="FeaturedSection-sliderLi"><button class="FeaturedSection-sliderPoint"></button>
+                    </li>
+                    <li class="FeaturedSection-sliderLi"><button class="FeaturedSection-sliderPoint"></button>
+                    </li>
+                    <li class="FeaturedSection-sliderLi"><button class="FeaturedSection-sliderPoint"></button>
+                    </li>
+                </ul>
             </div>
+
             <div class="FeaturedSection-textWrapper">
                 <h2 class="FeaturedSection-mainTitle">Un clásico reinterpretado</h2>
                 <p class="FeaturedSection-description">La silla Riva recupera la esencia del diseño clásico mediante una
@@ -120,10 +138,10 @@
                 </p>
                 <div class="FeaturedSection-colors">
                     <div class="ColorWrapper">
-                        <div class="Color Color--creamAlmond isActive" data-name="Crema almendra">
+                        <button class="Color Color--creamAlmond isActive" data-name="Crema almendra" data-color="crema-almendra">
                             <span class="Line Line--Dark1"></span>
                             <span class="Line Line--Dark2"></span>
-                        </div>
+                        </button>
                     </div>
                     <span class="ColorName">Crema almendra</span>
                 </div>
@@ -164,11 +182,11 @@
                 <article class="Product-article">
                     <div class="Product-imgWrapper">
                         <a href="vela.html" class="Product-a">
-                            <img src="assets/vela-verde-musgo-frontal.jpg" alt="Sillón Cromado Vela" loading="lazy"
+                            <img src="assets/vela-verde-musgo-frontal.webp" alt="Sillón Cromado Vela" loading="lazy"
                                 class="Product-img isVisible">
-                            <img src="assets/vela-blanco-frontal.jpg" alt="Sillón Cromado Vela" loading="lazy"
+                            <img src="assets/vela-blanco-frontal.webp" alt="Sillón Cromado Vela" loading="lazy"
                                 class="Product-img">
-                            <img src="assets/vela-bordeos-frontal.jpg" alt="Sillón Cromado Vela" loading="lazy"
+                            <img src="assets/vela-burdeos-frontal.webp" alt="Sillón Cromado Vela" loading="lazy"
                                 class="Product-img">
                             <div class="Product-colors">
                                 <div class="Product-color Product-color--greenMoss"></div>
@@ -190,11 +208,11 @@
                 <article class="Product-article">
                     <div class="Product-imgWrapper">
                         <a href="duna.html" class="Product-a">
-                            <img src="assets/duna-ocre-dorado-frontal.jpg" alt="Silla Tapizada Cromada Duna" loading="lazy"
+                            <img src="assets/duna-ocre-dorado-frontal.webp" alt="Silla Tapizada Cromada Duna" loading="lazy"
                                 class="Product-img isVisible">
-                                <img src="assets/duna-blanco-frontal.jpg" alt="Silla Tapizada Cromada Duna" loading="lazy"
+                                <img src="assets/duna-blanco-frontal.webp" alt="Silla Tapizada Cromada Duna" loading="lazy"
                                 class="Product-img">
-                                <img src="assets/duna-bordeos-frontal.jpg" alt="Silla Tapizada Cromada Duna" loading="lazy"
+                                <img src="assets/duna-burdeos-frontal.webp" alt="Silla Tapizada Cromada Duna" loading="lazy"
                                 class="Product-img">
                             <div class="Product-colors">
                                 <div class="Product-color Product-color--ochreGolden"></div>
@@ -216,11 +234,11 @@
                 <article class="Product-article">
                     <div class="Product-imgWrapper">
                         <a href="nara.html" class="Product-a">
-                            <img src="assets/nara-blanco-niebla-frontal.jpg" alt="Sillón Tapizado Nara" loading="lazy"
+                            <img src="assets/nara-blanco-niebla-frontal.webp" alt="Sillón Tapizado Nara" loading="lazy"
                                 class="Product-img isVisible">
-                                <img src="assets/nara-bordeos-frontal.jpg" alt="Sillón Tapizado Nara" loading="lazy"
+                                <img src="assets/nara-burdeos-frontal.webp" alt="Sillón Tapizado Nara" loading="lazy"
                                 class="Product-img">
-                                <img src="assets/nara-negro-carbon-frontal.jpg" alt="Sillón Tapizado Nara" loading="lazy"
+                                <img src="assets/nara-negro-carbon-frontal.webp" alt="Sillón Tapizado Nara" loading="lazy"
                                 class="Product-img">
                             <div class="Product-colors">
                                 <div class="Product-color Product-color--whiteMist"></div>

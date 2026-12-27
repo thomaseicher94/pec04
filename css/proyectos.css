@@ -440,6 +440,20 @@ p {
             transform: translateY(-0.3rem);
         }
     }
+
+    @media (max-width: 810px) {
+        grid-template-columns: 1fr;
+
+        .ProjectsHeader-imgWrapper {
+            display: none;
+        }
+
+        .ProjectsHeader-textWrapper {
+            width: 100%;
+            grid-template-columns: 1fr;
+            grid-template-rows: 1fr 4.375rem;
+        }
+    }
 }
 
 /* LISTADO PROYECTOS */

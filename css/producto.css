@@ -479,35 +479,107 @@ p {
     grid-template-columns: 2fr 1fr;
     grid-template-rows: 1fr 4.375rem;
 
-    .FeaturedSection-imgWrapper {
-        position: relative;
-    }
-
-    .FeaturedSection-img {
+    .FeaturedSection-sliderWrapper {
         width: 100%;
-        height: 46.875rem;
-        object-fit: cover;
+        min-height: 46.875rem;
         border-right: var(--borderSubtle);
+        position: relative;
+        overflow: hidden;
+        display: none;
     }
 
-    .FeaturedSection-imgSmallWrapper {
+    .FeaturedSection-sliderWrapper.isVisible {
+        display: block;
+    }
+
+    .FeaturedSection-sliderImg {
         width: 100%;
+        height: 100%;
+        object-fit: cover;
+        position: absolute;
+        opacity: 0;
+        transition: all .5s ease;
+    }
 
+    .FeaturedSection-sliderImg.isVisible {
+        opacity: 1;
+    }
+
+    .FeaturedSection-sliderButton {
+        width: 4rem;
+        height: 3rem;
+        backdrop-filter: blur(20px);
+        background-color: rgb(from var(--greenMint) r g b / 60%);
+        box-shadow: 0 0 20px 5px rgb(from var(--darkForestGreen) r g b / 10%);
+        position: absolute;
+        top: calc(50% - 1rem);
+        transition: background-color .5s ease;
+        z-index: 1;
+    }
+
+    .FeaturedSection-sliderButton--prev {
+        left: 0;
+    }
+
+    .FeaturedSection-sliderButton--next {
+        right: 0;
+    }
+
+    .FeaturedSection-sliderSymbol {
+        transition: scale .3s ease;
+    }
+
+    .FeaturedSection-sliderSymbol--prev {
+        width: 0.7rem;
+        margin: auto;
+        margin-right: 1.7rem;
+        rotate: 180deg;
+    }
+
+    .FeaturedSection-sliderSymbol--next {
+        width: 0.7rem;
+        margin: auto;
+        margin-left: 1.7rem;
+    }
+
+    .FeaturedSection-sliderButton:hover {
+        background-color: rgb(from var(--greenMint) r g b / 100%);
+
+        .FeaturedSection-sliderSymbol {
+            scale: 1.2;
+        }
+    }
+
+    .FeaturedSection-sliderUl {
         display: flex;
-        flex-flow: row nowrap;
-        justify-content: end;
-        align-items: center;
-        gap: 1.25rem;
-
+        justify-content: center;
+        gap: 1rem;
+        padding: 1rem 0 0;
         position: absolute;
         bottom: 5%;
+        left: 50%;
+        transform: translateX(-50%);
     }
 
-    .FeaturedSection-imgSmall {
-        width: 3.125rem;
-        height: 3.125rem;
-        object-fit: cover;
-        border: var(--borderSubtle)
+    .FeaturedSection-sliderPoint {
+        width: 1.5rem;
+        height: 1.5rem;
+        color: var(--burdeos);
+        backdrop-filter: blur(20px);
+        border: var(--borderSubtle);
+        background-color: rgb(from var(--greenMint) r g b / 40%);
+        transition: all .3s ease-in-out;
+    }
+
+    .FeaturedSection-sliderPoint:hover {
+        scale: 1.1;
+        background-color: rgb(from var(--greenMint) r g b / 80%);
+    }
+
+    .FeaturedSection-sliderPoint.isActive {
+        background-color: var(--greenMint);
+        border: var(--borderSubtle);
+        scale: 1.1;
     }
 
     .FeaturedSection-textWrapper {
@@ -621,7 +693,7 @@ p {
         background: var(--greenMint);
     }
 
-    .Color.isActive .Line{
+    .Color.isActive .Line {
         opacity: 1;
     }
 
@@ -726,17 +798,17 @@ p {
         grid-template-columns: 1fr;
         grid-template-rows: auto auto 4.375rem;
 
-        .FeaturedSection-imgWrapper {
+        .FeaturedSection-sliderWrapper {
             width: 100%;
+            min-height: 35rem;
             border-bottom: var(--borderSubtle);
-
+            border-right: none;
         }
 
-        .FeaturedSection-img {
+        .FeaturedSection-sliderImg {
             width: 100%;
-            height: 35rem;
             object-fit: cover;
-            border-right: none;
+
         }
 
         .FeaturedSection-purchase {
@@ -823,9 +895,9 @@ p {
         border-right: var(--borderSubtle);
     }
 
-    > *:nth-child(3n) {
-    border-right: 1px solid transparent;
-}
+    >*:nth-child(3n) {
+        border-right: 1px solid transparent;
+    }
 
     .Product-article {
         border-top: var(--borderSubtle);
